@@ -43,6 +43,25 @@ layout: base
 <section class="block tight" id="features">
   <div class="wrap">
     <div class="feature">
+      <div class="media">{% include shot.html kind="phone" name="03-songs" height=663 alt=t.alt.songs %}</div>
+      <div class="text">
+        <p class="eyebrow">{{ t.songs.eyebrow }}</p>
+        <h2>{{ t.songs.title }}</h2>
+        <p>{{ t.songs.text }}</p>
+        <p class="songs">{{ t.songs.list | join: " · " }} …</p>
+      </div>
+    </div>
+
+    <div class="feature flip">
+      <div class="media">{% include shot.html kind="phone" name="hum-to-score" height=663 alt=t.alt.hum %}</div>
+      <div class="text">
+        <p class="eyebrow">{{ t.hum.eyebrow }}</p>
+        <h2>{{ t.hum.title }}</h2>
+        <p>{{ t.hum.text }}</p>
+      </div>
+    </div>
+
+    <div class="feature">
       <div class="media">{% include shot.html kind="phone" name="02-notation" alt=t.alt.notation %}</div>
       <div class="text">
         <p class="eyebrow">{{ t.notation.eyebrow }}</p>
@@ -53,16 +72,6 @@ layout: base
     </div>
 
     <div class="feature flip">
-      <div class="media">{% include shot.html kind="phone" name="03-songs" alt=t.alt.songs %}</div>
-      <div class="text">
-        <p class="eyebrow">{{ t.songs.eyebrow }}</p>
-        <h2>{{ t.songs.title }}</h2>
-        <p>{{ t.songs.text }}</p>
-        <p class="songs">{{ t.songs.list | join: " · " }} …</p>
-      </div>
-    </div>
-
-    <div class="feature">
       <div class="media">{% include shot.html kind="phone" name="04-rainbow" alt=t.alt.rainbow %}</div>
       <div class="text">
         <p class="eyebrow">{{ t.rainbow.eyebrow }}</p>
@@ -123,6 +132,22 @@ layout: base
       <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg></span><h3>{{ t.more[0].title }}</h3><p>{{ t.more[0].text }}</p></div>
       <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 11h16M4 15h16"/><circle cx="9" cy="15" r="2" fill="currentColor"/><circle cx="15" cy="11" r="2" fill="currentColor"/></svg></span><h3>{{ t.more[1].title }}</h3><p>{{ t.more[1].text }}</p></div>
       <div class="card"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 11v6M9 14l3 3 3-3"/></svg></span><h3>{{ t.more[2].title }}</h3><p>{{ t.more[2].text }}</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block tight" id="premium">
+  <div class="wrap">
+    <div class="card premium">
+      <div>
+        <p class="eyebrow">{{ t.premium.eyebrow }}</p>
+        <h2>{{ t.premium.title }}</h2>
+      </div>
+      <div>
+        <p>{{ t.premium.text }}</p>
+        <p>{{ t.premium.manage }}</p>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">{{ t.premium.terms }}</a>
+      </div>
     </div>
   </div>
 </section>

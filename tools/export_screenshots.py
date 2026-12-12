@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
 """Make the site's images from the app's App Store screenshots.
 
-    python3 tools/export_screenshots.py <BabyPiano>/docs/app-store/screenshots-2.2/raw
+    python3 tools/export_screenshots.py <raw>
+
+Use a folder per language with the selected screenshots under iphone-6.9/
+and ipad-13/. For the 2.5 library and humming screens, use the unframed
+iPhone captures as 03-songs.png and hum-to-score.png. Older sets without
+hum-to-score.png leave both of these screens unchanged.
 
 For each language it writes assets/img/<code>/:
-  iphone-<name>-1434.webp, -717.webp   iPhone landscape (2868 x 1320 originals)
+  iphone-<name>-1434.webp, -717.webp   iPhone landscape
   ipad-<name>-860.webp, -430.webp      iPad portrait (2064 x 2752 originals)
   og.jpg                               1200 x 630 share card (needs Google Chrome)
 Also writes the icons in assets/icons/ from the app icon when --icon is given.
@@ -25,7 +30,8 @@ CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 # site language code -> folder name under raw/
 LANGS = {"en": "en", "zh-Hans": "zh-Hans", "zh-Hant": "zh-Hant", "ja": "ja", "ko": "ko",
          "de": "de", "fr": "fr", "es": "es", "pt-BR": "pt-BR"}
-IPHONE = ["01-follow-score", "02-notation", "03-songs", "04-rainbow"]
+IPHONE = ["01-follow-score", "02-notation", "04-rainbow"]
+LIBRARY = ["03-songs", "hum-to-score"]
 IPAD = ["06-music-stand"]
 
 
@@ -105,7 +111,10 @@ def main():
         src = os.path.join(args.raw, folder)
         out = os.path.join(ROOT, "assets", "img", code)
         os.makedirs(out, exist_ok=True)
-        for name in IPHONE:
+        has_library = os.path.isfile(os.path.join(src, "iphone-6.9", "hum-to-score.png"))
+        if not has_library:
+            print(code, "no hum-to-score.png, keeping the current library and humming screens")
+        for name in IPHONE + (LIBRARY if has_library else []):
             png = os.path.join(src, "iphone-6.9", name + ".png")
             for w in (1434, 717):
                 webp(png, os.path.join(out, f"iphone-{name}-{w}.webp"), w)

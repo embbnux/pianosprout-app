@@ -2,25 +2,29 @@
 layout: privacy
 kind: privacy
 lang: en
-updated: 2026-10-04
+updated: 2026-12-12
 ---
-**PianoSprout does not collect, upload or share any personal information.**
+**PianoSprout has no sign-up, ads, tracking or third-party analytics. The app turns humming into notes on your device. We do not receive your recordings or scores.**
 
-## What stays on your device
+## Microphone and audio files
 
-PianoSprout keeps your settings and the MIDI songs you import on your iPhone or iPad. The app never sends them anywhere. If you use iCloud Backup or another device backup, Apple may include them in that backup under Apple's own privacy policy. Deleting the app deletes them.
+The app asks for microphone access when you record a tune. You can also choose an audio file. You can replay a microphone recording in the current draft. My melodies saves the title and transcribed notes. The recording stays on the device and is excluded from score sync. You can turn off microphone access in system settings.
 
-## No network, no tracking
+## Local storage and backups
 
-The app does not connect to the internet. It has no accounts, no ads, no analytics, no tracking and no third-party SDKs.
+Settings, practice history and scores are stored on your device. When you import a score, the app reads only the MIDI, MusicXML or MXL file you select and keeps a local copy. Device backups may include app data. Deleting the app removes its local data. Scores already synced to iCloud remain there.
 
-## Permissions
+## Optional iCloud score sync
 
-The app does not ask for the microphone, camera, location, contacts, photos or any other permission. When you import a MIDI file, it reads only the file you pick in Files and copies it into the app.
+Sync is off by default. Premium subscribers can turn on iCloud sync in Settings › Parents › Premium. The app saves imported scores and their original score files, plus the titles and notes of saved hummed melodies, in your private iCloud database. Edits and deletions sync across devices with sync enabled on the same account. Score sync excludes voice recordings, practice history and settings.
 
-## Children
+Turning off sync or letting a subscription expire pauses syncing and keeps existing local and cloud scores. Changes and deletions made offline sync when syncing resumes.
 
-PianoSprout is made for children and families and collects no information from them. With Parental control on, a grown-up has to solve a quick sum before Settings or importing opens.
+## Subscriptions and parental checks
+
+Apple handles annual subscriptions, payments and purchase restoration. The app checks subscription status through StoreKit. We do not receive your payment card details.
+
+PianoSprout is designed for children and families. A grown-up must solve a sum to open Premium. When Parental control is on, the same check applies to opening Settings, importing or editing scores and transcribing a tune.
 
 ## This website
 

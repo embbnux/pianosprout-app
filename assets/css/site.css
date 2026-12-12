@@ -179,8 +179,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .ico { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: var(--accent-tint); color: var(--accent-deco); margin-bottom: 16px; }
 .ico svg { width: 22px; height: 22px; }
 
-.safe { padding: 44px 48px; display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px; align-items: center; }
-.safe h2 { font-size: 32px; font-weight: 720; }
+.premium, .safe { padding: 44px 48px; display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px; align-items: center; }
+.premium p:not(.eyebrow) { color: var(--text-2); margin-bottom: 12px; }
+.premium, .faq, .safe { overflow-wrap: anywhere; }
+.premium h2, .safe h2 { font-size: 32px; font-weight: 720; }
 .safe .text > p:not(.eyebrow) { margin-top: 12px; color: var(--text-2); }
 .safe .safe-link { margin-top: 14px; }
 .safe-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
@@ -266,8 +268,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .preset .art svg { width: 112px; height: auto; }
   .preset h3 { margin-top: 0; font-size: 19px; }
   .preset ul { margin-top: 8px; font-size: 14.5px; }
-  .safe { grid-template-columns: 1fr; padding: 28px 20px; gap: 24px; }
-  .safe h2, .contact h2 { font-size: 25px; }
+  .premium, .safe { grid-template-columns: 1fr; padding: 28px 20px; gap: 24px; }
+  .premium h2, .safe h2, .contact h2 { font-size: 25px; }
   .safe-grid { gap: 10px; }
   .safe-grid li { padding: 12px; font-size: 15px; }
   .contact { padding: 36px 20px; }

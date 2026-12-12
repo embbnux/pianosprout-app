@@ -1,7 +1,6 @@
-# Français. D'après le texte App Store de la 2.2 (BabyPiano docs/app-store/fr.md) ; réglages et titres comme dans l'app.
 meta:
   title: "PianoSprout – Appuyez sur la touche qui s'allume. Jouez un air que vous connaissez."
-  description: "Une app de piano pour les enfants et les débutants. Appuyez sur la touche qui s'allume et chaque note dure ce qu'indique la partition. Partition au-dessus des touches, 30 morceaux, notes arc-en-ciel et contrôle parental. Gratuite, sans publicité."
+  description: "Jouez 36 morceaux en suivant les touches lumineuses et transformez un air fredonné en partition. Sauvegarde gratuite, sans publicité. Abonnement annuel Premium en option."
   privacy_title: "Politique de confidentialité – PianoSprout"
 nav:
   features: Fonctions
@@ -15,20 +14,21 @@ badge_alt: Télécharger dans l'App Store
 hero:
   eyebrow: Un piano pour les enfants et les débutants
   title: "Appuyez sur la touche qui s'allume. Jouez un air que vous connaissez."
-  lead: "PianoSprout transforme votre iPhone ou iPad en un piano que tout le monde peut jouer. Appuyez sur la touche qui s'allume, et l'app joue chaque note exactement à la bonne durée. Les tout-petits, les enfants qui apprennent à lire la musique et les adultes qui veulent juste se détendre ont chacun leur façon de jouer."
+  lead: "Sur iPhone ou iPad, choisissez une comptine et suivez les touches qui s’allument. Un air vous trotte dans la tête ? Fredonnez-le, écoutez-le au piano, puis jouez-le vous-même."
   more: Voir comment ça marche
-  facts: [Gratuite, Sans publicité, Sans compte, Fonctionne hors ligne, iPhone et iPad]
+  facts: ["Téléchargement gratuit", "Sans publicité", "Sans inscription", "Jeu hors ligne", "iPhone et iPad"]
 alt:
   hero: "PianoSprout sur iPhone : une portée au-dessus du clavier, la touche à jouer s'allume en violet"
   notation: "La ligne de partition au-dessus des touches, en lettres"
-  songs: "Choisir un morceau : 30 morceaux, les plus faciles d'abord"
+  songs: "Bibliothèque avec le bouton Importer un morceau, Mes mélodies et les morceaux inclus"
+  hum: "Les huit notes d’un air fredonné au-dessus du clavier pour écouter, corriger et jouer"
   rainbow: "Notes arc-en-ciel : une couleur par note, sur les touches et la partition"
   ipad: "iPad en portrait : le pupitre affiche l'Ode à la joie sur plusieurs lignes"
 steps:
   title: Trois étapes pour un premier morceau
   items:
     - title: Choisir un morceau
-      text: "30 morceaux intégrés, les plus faciles d'abord, à commencer par Ah ! vous dirai-je, maman."
+      text: "36 morceaux intégrés, les plus faciles d'abord, à commencer par Ah ! vous dirai-je, maman."
     - title: Appuyer sur la touche qui s'allume
       text: "La prochaine touche s'allume en violet, avec son nom dessus. Une note répétée indique combien de fois appuyer."
     - title: Jouer jusqu'au bout
@@ -39,10 +39,14 @@ notation:
   text: "La partition défile au-dessus des touches pendant que vous jouez. La prochaine note est violette, comme la touche à jouer. Pas encore à l'aise avec la portée ? Passez aux chiffres ou aux lettres."
   chips: [Portée, "Chiffres 1 2 3", "Lettres C D E"]
 songs:
-  eyebrow: 30 morceaux
+  eyebrow: 36 morceaux
   title: "Les plus faciles d'abord, jusqu'à la Sonate au clair de lune"
-  text: "Comptines, chansons populaires et grands classiques, chacun sous le nom que vous connaissez. Touchez le titre au-dessus des touches pour changer de morceau, et enchaînez avec le suivant à la fin."
+  text: "Touchez le titre au-dessus du clavier pour retrouver comptines, airs traditionnels, classiques et six chants de Noël. Vos créations vous attendent en haut de la liste, dans « Mes mélodies »."
   list: ["Ah ! vous dirai-je, maman", "Marie avait un petit agneau", "Fleur de jasmin", "Ode à la joie", "Lettre à Élise", "Sonate au clair de lune"]
+hum:
+  eyebrow: "Du chant à la partition (bêta)"
+  title: "Jouez l’air que vous venez de fredonner"
+  text: "Fredonnez un court passage et écoutez-le au piano. Une note sonne faux ? Touchez-la, puis appuyez sur la touche voulue. Jouez la mélodie et enregistrez-la gratuitement dans « Mes mélodies »."
 rainbow:
   eyebrow: Notes arc-en-ciel
   title: "Pas encore lecteur ? Trouvez la touche à sa couleur."
@@ -71,17 +75,33 @@ more:
     text: "Piano à queue, guitare, violon, flûte, kalimba, steel drums, xylophone et plus. Changez d'un geste."
   - title: Jeu libre
     text: "Le clavier multi-touch est à vous. Ce que vous jouez s'écrit sur la portée au-dessus des touches."
-  - title: Importer MIDI
-    text: "Importez un fichier MIDI, choisissez une piste, et il devient un morceau à suivre comme ceux intégrés."
+  - title: "Import MIDI et MusicXML"
+    text: "Choisissez une piste ou une partie et suivez les touches lumineuses. Gardez gratuitement jusqu’à cinq partitions importées à la fois. Vos mélodies fredonnées ne comptent pas dans cette limite."
+premium:
+  eyebrow: "Abonnement annuel facultatif"
+  title: "PianoSprout Premium"
+  text: "Avec la synchronisation iCloud en option, reprenez sur iPad un morceau commencé sur iPhone. Importez autant de partitions que vous voulez et exportez vos mélodies fredonnées au format MIDI."
+  manage: "Dans Réglages › Parents › Premium, consultez le tarif annuel ou restaurez vos achats. L’abonnement se renouvelle chaque année jusqu’à sa résiliation dans votre compte Apple."
+  terms: "Conditions d’utilisation"
 safe:
   eyebrow: Pour les parents
   title: Sûr pour les enfants
-  text: "Avec le contrôle parental activé, les réglages et l'import ne s'ouvrent qu'après qu'un adulte a résolu un petit calcul."
-  items: [Sans publicité, Sans compte, Aucune donnée collectée, Fonctionne hors ligne]
+  text: "Avec le contrôle parental, un calcul précède l’accès aux réglages, l’importation et la modification des partitions ainsi que la transcription d’un air. L’accès à Premium demande toujours une vérification parentale."
+  items: ["Sans publicité", "Sans inscription", "Voix gardée sur l’appareil", "Transcription hors ligne"]
   privacy: Lire la politique de confidentialité
 faq:
   title: Questions et réponses
   items:
+    - q: "Qu’est-ce qui est gratuit ?"
+      a: "Les 36 morceaux, tous les instruments, la transcription des airs et leur sauvegarde sur cet appareil sont gratuits. Vous pouvez aussi garder cinq partitions importées à la fois. Supprimez-en une pour libérer une place."
+    - q: "Comment transcrire un air fredonné ?"
+      a: "Touchez le titre du morceau, puis « Du chant à la partition (bêta) » en haut à droite. Autorisez le micro et fredonnez une courte mélodie, une note à la fois. Vous pouvez aussi choisir un fichier audio."
+    - q: "Comment importer une partition ?"
+      a: "Touchez le titre, puis « Importer un morceau » en haut de la liste. Dans Fichiers, choisissez un fichier MIDI, MusicXML ou MXL compressé, sélectionnez la piste ou la partie et enregistrez."
+    - q: "Comment synchroniser iPhone et iPad ?"
+      a: "Connectez les deux appareils au même compte iCloud. Sur chacun, activez « Synchronisation iCloud » dans Réglages › Parents › Premium. Les partitions importées et les mélodies sauvegardées se synchronisent. La voix et l’historique des exercices restent sur l’appareil."
+    - q: "Que deviennent mes morceaux à la fin de l’abonnement ?"
+      a: "Vous pouvez toujours jouer et modifier vos morceaux. La synchronisation et l’export MIDI sont suspendus. L’import gratuit redevient possible dès que vous avez moins de cinq partitions importées."
     - q: "Le contrôle parental est activé. Comment le désactiver ?"
       a: "Touchez ⚙, résolvez le calcul, puis désactivez le contrôle parental dans « Parents »."
     - q: "Comment refaire le choix « Qui joue ? » ?"
@@ -90,16 +110,12 @@ faq:
       a: "Touchez le titre au-dessus des touches et choisissez un morceau. À la fin d'un morceau, vous pouvez aussi toucher « Suivant »."
     - q: "J'appuie sur une touche mais la partition n'avance pas."
       a: "Si la vérification du jeu est sur « Seulement les bonnes touches », seule la touche allumée fait avancer. Choisissez « Toute touche fait avancer » dans Réglages › Jeu pour que chaque touche compte."
-    - q: Comment ajouter mes propres morceaux ?
-      a: "Touchez le titre, puis « Importer MIDI » à la fin de la liste. Choisissez un fichier .mid dans Fichiers, une piste, puis touchez « Enregistrer »."
-    - q: "Mes morceaux importés me suivent-ils sur un nouvel iPhone ?"
-      a: "Oui, si vous restaurez le nouvel appareil depuis une sauvegarde iCloud. Supprimer puis réinstaller l'app les efface, et ils ne se synchronisent pas entre iPhone et iPad."
+    - q: "Comment travailler une seule mesure ?"
+      a: "Appuyez longuement sur une note de la partition au-dessus du clavier pour répéter la mesure en boucle. Pour arrêter, faites un appui long sur une note de la boucle."
     - q: "Je n'entends rien."
       a: "Vérifiez le volume. PianoSprout joue même en mode silencieux, et fonctionne avec des écouteurs Bluetooth."
     - q: Sur quels appareils fonctionne l'app ?
       a: "iPhone et iPad sous iOS 15.6 ou ultérieur. En paysage sur iPhone, en paysage ou en portrait sur iPad."
-    - q: "L'app est-elle payante ?"
-      a: "Non. Elle est gratuite, sans achats intégrés et sans publicité."
 contact:
   email: Écrivez-nous par e-mail
   title: Une question ou une idée ?

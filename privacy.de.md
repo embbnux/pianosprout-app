@@ -2,25 +2,29 @@
 layout: privacy
 kind: privacy
 lang: de
-updated: 2026-10-04
+updated: 2026-12-12
 ---
-**PianoSprout erhebt, überträgt und teilt keinerlei personenbezogene Daten.**
+**PianoSprout kommt ohne Registrierung, Werbung, Tracking und Analysedienste Dritter aus. Gesummte Melodien werden auf deinem Gerät in Noten umgewandelt. Wir erhalten weder deine Aufnahmen noch deine Noten.**
 
-## Was auf deinem Gerät bleibt
+## Mikrofon und Audiodateien
 
-PianoSprout speichert deine Einstellungen und die importierten MIDI-Lieder auf deinem iPhone oder iPad. Die App sendet sie nirgendwohin. Wenn du iCloud-Backup oder ein anderes Geräte-Backup nutzt, kann Apple sie darin einschließen; dafür gilt Apples eigene Datenschutzrichtlinie. Wenn du die App löschst, werden sie mitgelöscht.
+Wenn du eine Melodie aufnimmst, bittet die App um Zugriff auf das Mikrofon. Du kannst auch eine Audiodatei auswählen. Die Mikrofonaufnahme lässt sich nur im aktuellen Entwurf abspielen. Unter „Meine Melodien“ werden Titel und erkannte Noten gespeichert. Die Aufnahme bleibt auf dem Gerät und wird nicht mit den Noten synchronisiert. Den Mikrofonzugriff kannst du in den Systemeinstellungen deaktivieren.
 
-## Kein Netzwerk, kein Tracking
+## Lokale Daten und Backups
 
-Die App verbindet sich nicht mit dem Internet. Sie hat keine Konten, keine Werbung, keine Analyse, kein Tracking und keine SDKs von Drittanbietern.
+Einstellungen, Übungsverlauf und Noten bleiben auf deinem Gerät gespeichert. Beim Import liest die App nur die ausgewählte MIDI-, MusicXML- oder MXL-Datei und legt eine lokale Kopie an. Gerätebackups können App-Daten enthalten. Wenn du die App löschst, werden die lokalen Daten entfernt. Bereits synchronisierte Stücke bleiben in iCloud.
 
-## Berechtigungen
+## Optionale iCloud-Synchronisierung
 
-Die App fragt nicht nach Mikrofon, Kamera, Standort, Kontakten, Fotos oder anderen Berechtigungen. Beim Import einer MIDI-Datei liest sie nur die Datei, die du in „Dateien“ auswählst, und kopiert sie in die App.
+Die Synchronisierung ist zunächst deaktiviert. Mit Premium kannst du sie unter Einstellungen › Eltern › Premium einschalten. Importierte Stücke und ihre ursprünglichen Notendateien sowie Titel und Noten gespeicherter gesummter Melodien werden in deiner privaten iCloud-Datenbank gespeichert. Auf Geräten mit demselben Account und aktiver Synchronisierung werden auch Änderungen und Löschungen übernommen. Aufnahmen, Übungsverlauf und Einstellungen sind von der Notensynchronisierung ausgenommen.
 
-## Kinder
+Wenn du die Synchronisierung deaktivierst oder dein Abo endet, pausiert der Abgleich. Vorhandene Stücke bleiben lokal und in iCloud gespeichert. Sobald die Synchronisierung wieder läuft, werden auch Änderungen und Löschungen aus der Offlinezeit übernommen.
 
-PianoSprout ist für Kinder und Familien gemacht und erhebt keine Daten von Kindern. Ist der Jugendschutz eingeschaltet, muss ein Erwachsener eine kleine Rechenaufgabe lösen, bevor sich Einstellungen oder Import öffnen.
+## Abonnement und Kinderschutz
+
+Apple verwaltet das Jahresabo, die Zahlungen und die Wiederherstellung von Käufen. Die App prüft den Abostatus über StoreKit. Wir erhalten keine Zahlungskartendaten.
+
+PianoSprout richtet sich an Kinder und Familien. Vor dem Öffnen von Premium muss ein Erwachsener immer eine Rechenaufgabe lösen. Bei aktiviertem Jugendschutz gilt das auch für die Einstellungen, den Import und die Bearbeitung von Noten sowie die Umwandlung von Summen in Noten.
 
 ## Diese Website
 

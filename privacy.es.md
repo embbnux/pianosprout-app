@@ -2,25 +2,29 @@
 layout: privacy
 kind: privacy
 lang: es
-updated: 2026-10-04
+updated: 2026-12-12
 ---
-**PianoSprout no recopila, envía ni comparte ningún dato personal.**
+**PianoSprout funciona sin registro, publicidad, rastreo ni análisis de terceros. Las melodías se transcriben en el dispositivo. No recibimos tus grabaciones ni tus partituras.**
 
-## Lo que se queda en tu dispositivo
+## Micrófono y archivos de audio
 
-PianoSprout guarda tus ajustes y las canciones MIDI que importas en tu iPhone o iPad. La app no las envía a ningún sitio. Si usas la copia de seguridad de iCloud u otra copia del dispositivo, Apple puede incluirlas en ella, según su propia política de privacidad. Al borrar la app, se borran también.
+La app pide acceso al micrófono cuando grabas un tarareo. También puedes elegir un archivo de audio. La grabación del micrófono solo se puede escuchar en el borrador actual. En «Mis melodías» se guardan el título y las notas transcritas. La grabación se queda en el dispositivo y queda fuera de la sincronización de partituras. Puedes desactivar el acceso al micrófono en los ajustes del sistema.
 
-## Sin conexión, sin seguimiento
+## Almacenamiento local y copias de seguridad
 
-La app no se conecta a internet. No tiene cuentas, anuncios, analíticas, seguimiento ni SDK de terceros.
+Los ajustes, el historial de práctica y las partituras se guardan en el dispositivo. Al importar, la app solo lee el archivo MIDI, MusicXML o MXL que elijas y guarda una copia local. Las copias de seguridad del dispositivo pueden incluir datos de la app. Si eliminas la app, se borran sus datos locales. Las partituras ya sincronizadas se conservan en iCloud.
 
-## Permisos
+## Sincronización opcional con iCloud
 
-La app no pide acceso al micrófono, la cámara, la ubicación, los contactos, las fotos ni ningún otro permiso. Al importar un archivo MIDI, solo lee el archivo que eliges en Archivos y lo copia en la app.
+La sincronización está desactivada de forma predeterminada. Con Premium puedes activarla en Ajustes › Padres › Premium. En tu base de datos privada de iCloud se guardan las partituras importadas y sus archivos originales, así como los títulos y las notas de los tarareos guardados. Los cambios y las eliminaciones se sincronizan entre los dispositivos de la misma cuenta que tengan la opción activada. Las grabaciones de voz, los ajustes y el historial de práctica quedan fuera de la sincronización de partituras.
 
-## Niños
+Si desactivas la sincronización o finaliza la suscripción, la sincronización se pausa y conservas las partituras locales y las de iCloud. Al reanudarla se aplican también los cambios y eliminaciones que hiciste sin conexión.
 
-PianoSprout está pensada para niños y familias y no recopila información de los niños. Con el control parental activado, un adulto tiene que resolver una cuenta sencilla antes de abrir los ajustes o la importación.
+## Suscripción y control parental
+
+Apple gestiona la suscripción anual, los pagos y la restauración de compras. La app comprueba el estado de la suscripción mediante StoreKit. No recibimos los datos de tu tarjeta.
+
+PianoSprout está pensada para niños y familias. Para acceder a Premium siempre se pide a un adulto que resuelva una suma. Si activas el control parental, también se pide para abrir los ajustes, importar o editar partituras y transcribir tarareos.
 
 ## Este sitio web
 

@@ -1,8 +1,6 @@
-# Words on the site in English. Based on the 2.2 App Store copy (BabyPiano docs/app-store/en.md);
-# names of settings and songs follow the app's string catalog.
 meta:
   title: "PianoSprout – Tap the glowing key. Play a song you know."
-  description: "A piano app for children and beginners. Tap the glowing key and each note plays for its written length. Sheet music above the keys, 30 songs, rainbow notes and a parent lock. Free, no ads."
+  description: "Play 36 songs on light-up keys or hum a tune and turn it into sheet music on iPhone and iPad. Save melodies for free. No ads. Optional annual Premium subscription."
   privacy_title: "Privacy Policy – PianoSprout"
 nav:
   features: Features
@@ -16,20 +14,21 @@ badge_alt: Download on the App Store
 hero:
   eyebrow: A piano for children and beginners
   title: "Tap the glowing key. Play a song you know."
-  lead: "PianoSprout turns your iPhone or iPad into a piano anyone can play. Tap the glowing key and the app plays each note for exactly the right length. Toddlers, kids learning to read music and grown-ups who just want to relax each get their own way to play."
+  lead: "Pick Twinkle, Twinkle, Little Star and follow the glowing keys on your iPhone or iPad. Have a tune of your own? Hum it, hear it on the piano, then play it yourself."
   more: See how it works
-  facts: [Free, No ads, No account, Works offline, iPhone and iPad]
+  facts: ["Free download", "No ads", "No sign-up", "Play offline", "iPhone and iPad"]
 alt:
   hero: "PianoSprout on iPhone: a staff above the keyboard, and the key to play glowing purple"
   notation: "The score line above the keys in letters"
-  songs: "Choose a song: 30 songs, easiest first"
+  songs: "Song library showing Import Song, a tune saved in My melodies and the built-in songs"
+  hum: "Eight notes from a hummed tune above the keyboard, ready to hear, edit or play"
   rainbow: "Rainbow notes: one color per note on the keys and the score"
   ipad: "iPad in portrait: the music stand shows Ode to Joy across several lines"
 steps:
   title: Three steps to your first song
   items:
     - title: Pick a song
-      text: "30 built-in songs, easiest first, starting with Twinkle, Twinkle, Little Star."
+      text: "36 built-in songs, easiest first, starting with Twinkle, Twinkle, Little Star."
     - title: Tap the glowing key
       text: "The next key glows purple with its name on it. A repeated note shows how many times to press."
     - title: Play it to the end
@@ -40,10 +39,14 @@ notation:
   text: "Sheet music runs above the keys and scrolls as you play. The next note is purple, just like the key to press. Not reading the staff yet? Switch to numbers or letters."
   chips: [Staff, "Numbers 1 2 3", "Letters C D E"]
 songs:
-  eyebrow: 30 songs
+  eyebrow: 36 songs
   title: "Easiest first, from Twinkle Star to the Moonlight Sonata"
-  text: "Nursery rhymes, folk songs and classics, each named the way you know it. Tap the song name above the keys to change songs, and go straight on to the next one when you finish."
+  text: "Tap the song name above the keys to find nursery rhymes, folk songs, classical pieces and six Christmas tunes. Your own tunes are waiting at the top under My melodies."
   list: ["Twinkle, Twinkle, Little Star", "Mary Had a Little Lamb", "Jasmine Flower", "Ode to Joy", "Für Elise", "Moonlight Sonata"]
+hum:
+  eyebrow: "Hum to sheet music (Beta)"
+  title: "Play the tune you just hummed"
+  text: "Hum a short phrase and hear the piano play it back. To change a note, tap it and press the key you meant. Play along, then save it to My melodies for free."
 rainbow:
   eyebrow: Rainbow notes
   title: "Can't read yet? Find the key by its color."
@@ -72,17 +75,33 @@ more:
     text: "Grand piano, guitar, violin, flute, kalimba, steel drums, xylophone and more. Change with one tap."
   - title: Free play
     text: "The multi-touch keyboard is all yours. What you play is written on the staff above the keys."
-  - title: Import MIDI
-    text: "Import a MIDI file, pick a track, and it becomes a song to play along with, like the built-in ones."
+  - title: "Import MIDI and MusicXML"
+    text: "Pick a track or part and follow the glowing keys. Keep up to five imported scores at a time for free. Melodies you hum have their own space."
+premium:
+  eyebrow: "Optional annual subscription"
+  title: "PianoSprout Premium"
+  text: "Start a tune on your iPhone and play it on your iPad with optional iCloud sync. Premium also lets you import unlimited scores and export hummed melodies as MIDI files."
+  manage: "Go to Settings › Parents › Premium to see the local price or restore purchases. The subscription renews annually until you cancel in your Apple Account."
+  terms: "Terms of Use"
 safe:
   eyebrow: For parents
   title: Safe for kids
-  text: "With Parental control on, Settings and importing open only after a grown-up solves a quick sum."
-  items: [No ads, No account, No data collected, Works offline]
+  text: "With Parental control on, a grown-up solves a sum before opening Settings, importing or editing a score, or turning a hum into notes. Premium always requires a grown-up check."
+  items: ["No ads", "No sign-up", "Voice stays on device", "Hum offline"]
   privacy: Read the privacy policy
 faq:
   title: Questions and answers
   items:
+    - q: "What can I do for free?"
+      a: "Play all 36 songs, use every instrument, turn humming into notes and save melodies on this device. You can also keep five imported scores at a time. Delete one to make room for another."
+    - q: "How do I turn a hum into notes?"
+      a: "Tap the song name above the keys, then Hum to sheet music (Beta) at the top right. Allow microphone access and hum a short tune, one note at a time. You can also choose an audio file."
+    - q: "How do I import a score?"
+      a: "Tap the song name, then Import Song at the top of the library. Choose a MIDI, MusicXML or compressed MXL file in Files, select a track or part and save."
+    - q: "How do I sync songs between iPhone and iPad?"
+      a: "Sign in to the same iCloud account on both devices. On each, turn on iCloud sync under Settings › Parents › Premium. Imported scores and saved melodies sync. Voice recordings and practice history stay on the device."
+    - q: "What happens if my subscription ends?"
+      a: "You can still play and edit all saved songs. Sync and MIDI export pause. You can import again for free once you have fewer than five imported scores."
     - q: "Parental control is on. How do I turn it off?"
       a: "Tap ⚙, solve the sum, and turn off Parental control under Parents."
     - q: "How do I pick “Who's playing?” again?"
@@ -91,16 +110,12 @@ faq:
       a: "Tap the song name above the keys and pick one. When a song ends, you can also tap “Next”."
     - q: "I tap a key but the score doesn't move on."
       a: "With Play check set to “Only correct keys”, only the glowing key moves on. Choose “Any key moves on” under Settings › Play to let every key count."
-    - q: How do I add my own songs?
-      a: "Tap the song name, then Import MIDI at the end of the list. Choose a .mid file in Files, pick a track and tap Save."
-    - q: "Do my imported songs come with me to a new phone?"
-      a: "Yes, if you set up the new phone from an iCloud backup. Deleting and reinstalling the app removes them, and they don't sync between iPhone and iPad."
+    - q: "How do I practice just one measure?"
+      a: "Press and hold a note in the score above the keys to loop that measure. Press and hold a note inside the loop to stop."
     - q: "I can't hear anything."
       a: "Check the volume. PianoSprout plays even when the Ring/Silent switch is set to silent, and works with Bluetooth headphones."
     - q: Which devices does it run on?
       a: "iPhone and iPad with iOS 15.6 or later. It plays in landscape on iPhone, and in landscape or portrait on iPad."
-    - q: Does it cost anything?
-      a: "No. It's free, with no in-app purchases and no ads."
 contact:
   email: Email us
   title: Still have a question or an idea?
