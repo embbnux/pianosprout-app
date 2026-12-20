@@ -77,11 +77,11 @@
     <div class="footer-top">
       <div>
         <a class="brand" href="{{ L.home }}"><img src="/assets/icons/icon-64.png" alt="" width="30" height="30">{{ L.app }}{% if L.sub %} <small>{{ L.sub }}</small>{% endif %}</a>
-        <p class="footer-links"><a href="{{ L.privacy }}">{{ t.footer.privacy }}</a><a href="{{ L.home }}#support">{{ t.footer.faq }}</a><a href="{{ site.github_url }}">{{ t.footer.github }}</a></p>
+        <p class="footer-links"><a href="{{ L.privacy }}.html">{{ t.footer.privacy }}</a><a href="{{ L.home }}#support">{{ t.footer.faq }}</a><a href="{{ site.github_url }}">{{ t.footer.github }}</a></p>
       </div>
       <nav class="footer-langs" aria-label="{{ t.footer.languages }}">
         {%- for l in site.data.languages %}
-        <a href="{% if page.kind == 'privacy' %}{{ l.privacy }}{% else %}{{ l.home }}{% endif %}" hreflang="{{ l.code }}" lang="{{ l.code }}"{% if l.code == lang %} aria-current="page"{% endif %}>{{ l.name }}</a>
+        <a href="{% if page.kind == 'privacy' %}{{ l.privacy }}.html{% else %}{{ l.home }}{% endif %}" hreflang="{{ l.code }}" lang="{{ l.code }}"{% if l.code == lang %} aria-current="page"{% endif %}>{{ l.name }}</a>
         {%- endfor %}
       </nav>
     </div>

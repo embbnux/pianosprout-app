@@ -8,6 +8,10 @@ and ipad-13/. For the 2.5 library and humming screens, use the unframed
 iPhone captures as 03-songs.png and hum-to-score.png. Older sets without
 hum-to-score.png leave both of these screens unchanged.
 
+For just the 2.6 practice gallery, use --practice-only with acoustic-piano.png,
+two-hands.png and free-play.png under each language's iphone-6.9/ folder.
+These are unframed 2532 x 1170 captures from the app.
+
 For each language it writes assets/img/<code>/:
   iphone-<name>-1434.webp, -717.webp   iPhone landscape
   ipad-<name>-860.webp, -430.webp      iPad portrait (2064 x 2752 originals)
@@ -33,6 +37,7 @@ LANGS = {"en": "en", "zh-Hans": "zh-Hans", "zh-Hant": "zh-Hant", "ja": "ja", "ko
 IPHONE = ["01-follow-score", "02-notation", "04-rainbow"]
 LIBRARY = ["03-songs", "hum-to-score"]
 IPAD = ["06-music-stand"]
+PRACTICE = ["acoustic-piano", "two-hands", "free-play"]
 
 
 def webp(src, dst, width):
@@ -101,6 +106,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("raw", help="screenshots-<version>/raw folder of the BabyPiano repo")
     ap.add_argument("--icon", help="the app's 1024 x 1024 icon, to remake assets/icons")
+    ap.add_argument("--practice-only", action="store_true", help="only export the 2.6 practice gallery")
     ap.add_argument("--no-og", action="store_true", help="skip the share cards")
     args = ap.parse_args()
     if shutil.which("cwebp") is None:
@@ -112,12 +118,16 @@ def main():
         out = os.path.join(ROOT, "assets", "img", code)
         os.makedirs(out, exist_ok=True)
         has_library = os.path.isfile(os.path.join(src, "iphone-6.9", "hum-to-score.png"))
-        if not has_library:
+        if not has_library and not args.practice_only:
             print(code, "no hum-to-score.png, keeping the current library and humming screens")
-        for name in IPHONE + (LIBRARY if has_library else []):
+        phones = PRACTICE if args.practice_only else IPHONE + (LIBRARY if has_library else [])
+        for name in phones:
             png = os.path.join(src, "iphone-6.9", name + ".png")
             for w in (1434, 717):
                 webp(png, os.path.join(out, f"iphone-{name}-{w}.webp"), w)
+        if args.practice_only:
+            print(code, "practice gallery done")
+            continue
         for name in IPAD:
             png = os.path.join(src, "ipad-13", name + ".png")
             for w in (860, 430):

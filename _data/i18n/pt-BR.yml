@@ -1,6 +1,6 @@
 meta:
   title: "PianoSprout – Toque na tecla que acende e uma música conhecida ganha vida"
-  description: "Toque 36 músicas com as teclas iluminadas ou transforme o que cantarola em partitura. Salve suas melodias de graça. Sem anúncios, com assinatura anual Premium opcional."
+  description: "Siga as teclas iluminadas no iPhone ou iPad. Toque 36 músicas com mais de 70 instrumentos, importe partituras MIDI e MusicXML ou transforme uma melodia cantarolada em notas. Sem anúncios ou cadastro."
   privacy_title: "Política de privacidade – PianoSprout"
 nav:
   features: Recursos
@@ -14,7 +14,7 @@ badge_alt: Baixar na App Store
 hero:
   eyebrow: Um piano para crianças e iniciantes
   title: "Toque na tecla que acende e uma música conhecida ganha vida"
-  lead: "Escolha “Brilha, Brilha Estrelinha” no iPhone ou iPad e siga as teclas que acendem. Pensou em uma melodia? Cantarole, ouça como fica no piano e toque você mesmo."
+  lead: "De uma cantiga a uma sonata de Beethoven, escolha o que você quer tocar e siga as teclas iluminadas. Importe partituras MIDI ou MusicXML ou cantarole uma melodia e toque as notas no iPhone ou iPad."
   more: Veja como funciona
   facts: ["Baixe grátis", "Sem anúncios", "Sem cadastro", "Toque offline", "iPhone e iPad"]
 alt:
@@ -25,24 +25,44 @@ alt:
   rainbow: "Notas arco-íris: uma cor por nota nas teclas e na partitura"
   ipad: "iPad na vertical: a estante mostra o Hino à Alegria em várias linhas"
 steps:
-  title: Três passos para a primeira música
+  title: "Três passos para a primeira música"
   items:
-    - title: Escolha uma música
-      text: "36 músicas incluídas, as mais fáceis primeiro, começando por Brilha, Brilha Estrelinha."
-    - title: Toque na tecla que acende
+    - title: "Escolha uma música"
+      text: "Escolha uma das 36 músicas incluídas ou abra uma partitura que você importou."
+    - title: "Toque na tecla que acende"
       text: "A próxima tecla acende em roxo, com o nome escrito nela. Uma nota repetida mostra quantas vezes apertar."
-    - title: Toque até o fim
-      text: "Com a duração automática, cada nota soa pelo tempo indicado. Cada música terminada acaba com uma pequena comemoração."
+    - title: "Continue de onde parou"
+      text: "O app lembra onde você parou em cada música. Toque e segure uma nota para repetir aquele compasso difícil."
+practice:
+  preview: "Prévia da versão 2.6"
+  live: "Novidades da versão 2.6"
+  title: "Da tela ao piano de casa"
+  scenes:
+    - label: "Piano acústico"
+      title: "A partitura acompanha você"
+      text: "Coloque o iPhone ou iPad na estante do piano, escolha “Piano acústico” (beta) e toque em “Ouvir meu piano”. Toque uma nota por vez e veja o quadro roxo avançar na partitura."
+      detail: "O microfone reconhece notas individuais de E3 a A5. Se uma nota passar despercebida, toque no teclado pequeno para continuar."
+      alt: "Um quadro roxo marca a nota atual acima de um teclado pequeno no modo Piano acústico"
+    - label: "Duas mãos"
+      title: "Primeiro uma mão, depois as duas"
+      text: "Músicas como Para Elisa e Cânone em Ré têm partes para as duas mãos. Enquanto você toca a melodia na tela, o app pode fazer o acompanhamento."
+      detail: "Use “Só partitura” para virar páginas e repetir trechos. Conecte um teclado MIDI via USB para tocar acordes e praticar com uma mão ou com as duas."
+      alt: "Modo Só partitura com linhas separadas para as mãos direita e esquerda"
+    - label: "Ouvir de novo"
+      title: "Ouça o trecho que acabou de tocar"
+      text: "Enquanto toca livremente, toque em “Guardar este trecho” para ouvir de graça as notas dos últimos 30 segundos, aproximadamente."
+      detail: "Com o Premium, você pode editar as notas, salvar a música no aparelho ou exportar em MIDI. Os improvisos ficam fora da sincronização de partituras com o iCloud."
+      alt: "“Guardar este trecho” mostra as notas tocadas e permite ouvi-las ao piano"
 notation:
   eyebrow: Linha da partitura
   title: "Pauta, números ou letras: leia música do seu jeito"
   text: "A partitura avança acima das teclas enquanto você toca. A próxima nota é roxa, como a tecla a apertar. Ainda não lê pauta? Mude para números ou letras."
   chips: [Pauta, "Números 1 2 3", "Letras C D E"]
 songs:
-  eyebrow: 36 músicas
-  title: "As mais fáceis primeiro, de Brilha, Brilha Estrelinha à Sonata ao Luar"
-  text: "Toque no nome da música acima das teclas para escolher cantigas, músicas folclóricas, peças clássicas e seis canções de Natal. Suas criações ficam no topo da lista, em “Minhas melodias”."
-  list: ["Brilha, Brilha Estrelinha", "Maria Tinha um Carneirinho", "Flor de Jasmim", "Hino à Alegria", "Para Elisa", "Sonata ao Luar"]
+  eyebrow: "36 músicas"
+  title: "Do Hino à Alegria a Para Elisa"
+  text: "Encontre cantigas, músicas folclóricas e clássicos que você sempre quis tocar. As melodias que você cantarolou e salvou ficam em “Minhas melodias”."
+  list: ["Flor de Jasmim", "Hino à Alegria", "Para Elisa", "Sonata ao Luar"]
 hum:
   eyebrow: "Do canto à partitura (beta)"
   title: "Toque o que você acabou de cantarolar"
@@ -52,20 +72,23 @@ rainbow:
   title: "Ainda não sabe ler? Encontre a tecla pela cor."
   text: "Cada nome de nota tem a sua cor, a mesma nas teclas e na partitura. Para os pequenos que ainda não leem. Ative em Configurações › Exibição."
 who:
-  eyebrow: Quem vai tocar?
-  title: "Escolha quem vai tocar e o app se configura sozinho"
-  text: "Um cartão na primeira vez que o app abre. Escolha o mais parecido; dá para mudar depois nas Configurações."
-  child_keys: [C, D, E]
+  eyebrow: "Quatro jeitos de tocar"
+  title: "Como quer tocar?"
+  text: "Toque com seu filho, pratique sua música favorita ou deixe a partitura de lado para improvisar."
+  child_keys: ["C", "D", "E"]
   presets:
-    - name: Pequenino
-      who: "Ainda não sabe ler · Toca pelas cores"
-      items: [Notas arco-íris, Qualquer tecla avança, Controle dos Pais ativado]
-    - name: Criança
+    - name: "Tocar por cores"
+      who: "Teclas mágicas · Toca pelas cores"
+      items: ["Notas arco-íris", "Qualquer tecla toca a próxima nota da melodia", "Controle dos Pais ativado"]
+    - name: "Nomes das notas"
       who: "Aprende as notas · Toca pelas letras"
-      items: ["Letras, com o nome em cada tecla", Qualquer tecla avança, Controle dos Pais ativado]
-    - name: Aprendiz
+      items: ["Letras, com o nome em cada tecla", "Qualquer tecla avança", "Controle dos Pais ativado"]
+    - name: "Praticar uma música"
       who: "Aprende a ler música · Avança se acertar"
-      items: [Pauta, "Só teclas corretas, com um aviso no erro", Você decide a duração das notas]
+      items: ["Pauta", "Só teclas corretas, com um aviso no erro", "Repetir um compasso"]
+    - name: "Tocar livre"
+      who: "Crie sua própria melodia"
+      items: ["Várias teclas ao mesmo tempo", "Veja as notas enquanto toca", "Mais de 70 instrumentos"]
 ipad:
   eyebrow: iPad
   title: Mais partitura no iPad
@@ -80,42 +103,51 @@ more:
 premium:
   eyebrow: "Assinatura anual opcional"
   title: "PianoSprout Premium"
-  text: "Com a sincronização opcional pelo iCloud, comece no iPhone e continue no iPad. Importe quantas partituras quiser e exporte as melodias que cantarolar como arquivos MIDI."
-  manage: "Em Configurações › Pais › Premium, consulte o preço anual ou restaure compras. A assinatura se renova a cada ano até você cancelar pela Conta Apple."
+  text: "Com o Premium, você importa partituras sem limite e exporta melodias cantaroladas em MIDI. Ative o iCloud se quiser sincronizar partituras importadas e transcrições salvas das melodias que cantarolou."
+  manage: "Abra o Premium para consultar o preço local ou restaurar compras. A assinatura é renovada anualmente até o cancelamento na sua Conta Apple."
   terms: "Termos de uso"
+  practice: "Pratique uma música em outro tom. Se você tiver dificuldade no mesmo trecho em várias sessões com “Só teclas corretas” ou MIDI, a análise semanal pode sugerir dois compassos para praticar."
+  path: "Configurações › Premium"
+  legacy: "Configurações › Pais › Premium"
 safe:
   eyebrow: Para os pais
   title: Seguro para crianças
   text: "Com o controle dos pais ativado, um adulto resolve uma conta para abrir as configurações, importar ou editar partituras e transcrever melodias. A tela Premium sempre exige essa verificação."
   items: ["Sem anúncios", "Sem cadastro", "Voz só no aparelho", "Cantarole offline"]
   privacy: Ler a política de privacidade
+  stand: "Com o Controle dos Pais ativado, também é preciso passar pela verificação de um adulto para abrir a estante de partituras."
 faq:
-  title: Perguntas frequentes
+  title: "Perguntas frequentes"
   items:
     - q: "O que posso usar de graça?"
-      a: "Você pode tocar as 36 músicas, usar todos os instrumentos, transformar o que cantarola em notas e salvar no aparelho. Também pode manter cinco partituras importadas de cada vez. Apague uma para dar lugar a outra."
+      a: "As 36 músicas, mais de 70 instrumentos, as teclas iluminadas e o histórico básico são grátis. Você pode salvar melodias cantaroladas no aparelho e manter até cinco partituras importadas no total entre MIDI e MusicXML. As melodias cantaroladas não entram nesse limite."
     - q: "Como transformar o que cantarolo em partitura?"
-      a: "Toque no nome da música e depois em “Do canto à partitura (beta)” no canto superior direito. Permita o acesso ao microfone e cantarole um trecho curto, uma nota por vez. Também dá para escolher um arquivo de áudio."
+      a: "Na biblioteca, toque em “Do canto à partitura” (beta) no canto superior direito. Permita o acesso ao microfone e cantarole uma nota por vez ou escolha um arquivo de áudio. A versão 2.6 aceita gravações ou trechos de até cinco minutos."
     - q: "Como importar uma partitura?"
-      a: "Toque no nome da música e em “Importar música” no topo da biblioteca. No app Arquivos, escolha um arquivo MIDI, MusicXML ou MXL compactado. Selecione a faixa ou parte e salve."
+      a: "Toque em “Importar música” na biblioteca. Em Arquivos, escolha um arquivo MIDI, MusicXML ou MXL compactado. Selecione uma faixa ou parte, confira a prévia e salve."
     - q: "Como sincronizar o iPhone e o iPad?"
-      a: "Entre na mesma conta do iCloud nos dois aparelhos. Em cada um, ative “Sincronização com iCloud” em Configurações › Pais › Premium. As partituras importadas e as melodias salvas são sincronizadas. A voz e o histórico de prática ficam no aparelho."
+      a: "Use a mesma conta do iCloud e ative a sincronização no Premium dos dois aparelhos. Ela vem desativada. Apenas as partituras importadas com os arquivos originais e as transcrições salvas das melodias cantaroladas são sincronizadas. Gravações, histórico de prática e improvisos ficam no aparelho."
     - q: "O que acontece quando a assinatura acaba?"
-      a: "Você ainda pode tocar e editar as músicas salvas. A sincronização e a exportação MIDI ficam pausadas. Quando tiver menos de cinco partituras importadas, poderá voltar a importar de graça."
+      a: "Você ainda pode tocar as partituras salvas no aparelho. A sincronização e a exportação MIDI ficam pausadas. Quando tiver menos de cinco partituras importadas, poderá voltar a importar de graça."
     - q: "O Controle dos Pais está ativado. Como desativo?"
-      a: "Toque em ⚙, resolva a continha e desative o Controle dos Pais em \"Pais\"."
-    - q: "Como escolho \"Quem vai tocar?\" de novo?"
-      a: "Configurações › Pais › Quem vai tocar."
-    - q: Como troco de música?
-      a: "Toque no nome da música acima das teclas e escolha outra. No fim de uma música, você também pode tocar em \"Próxima\"."
+      a: "Abra as configurações, resolva a soma e desative o Controle dos Pais."
+      paths: "2.6 · Configurações › Mais › Controle dos Pais  /  2.5 · Configurações › Pais › Controle dos Pais"
+    - q: "Como escolho outro jeito de tocar?"
+      a: "2.6 · Configurações › Mais › Como quer tocar?  /  2.5 · Configurações › Pais › Quem vai tocar"
+    - q: "Como troco de música?"
+      a: "Na versão 2.6, toque na lista com notas no canto superior esquerdo. Na 2.5, toque no título acima das teclas. Escolha uma música para voltar ao teclado."
     - q: "Toco uma tecla, mas a partitura não avança."
       a: "Se a verificação ao tocar estiver em \"Só teclas corretas\", só a tecla acesa faz avançar. Escolha \"Qualquer tecla avança\" em Configurações › Tocar para que qualquer tecla conte."
     - q: "Como treinar um único compasso?"
       a: "Toque e segure uma nota na partitura acima do teclado para repetir o compasso. Para parar, toque e segure uma nota dentro do trecho em repetição."
-    - q: Não sai som.
+    - q: "Não sai som."
       a: "Confira o volume. O PianoSprout toca mesmo no modo silencioso e funciona com fones Bluetooth."
-    - q: Em quais aparelhos funciona?
+    - q: "Em quais aparelhos funciona?"
       a: "iPhone e iPad com iOS 15.6 ou posterior. No iPhone, toca-se na horizontal; no iPad, na horizontal ou na vertical."
+    - q: "2.6 · O app grava o som do piano?"
+      a: "Para acompanhar o piano, o app só usa o microfone depois que você toca em “Testar tecla” ou “Ouvir meu piano”. O som é processado em tempo real no aparelho, sem ser gravado ou enviado. A leitura da partitura, o teclado na tela e o MIDI via USB não precisam do microfone."
+    - q: "2.6 · Posso tocar acordes no piano?"
+      a: "Para tocar acordes, conecte um teclado MIDI via USB. No modo Piano acústico (beta), o microfone reconhece uma nota por vez de E3 a A5. Ruídos ou a ressonância do pedal podem atrapalhar a identificação das notas."
 contact:
   email: Envie um e-mail
   title: Ficou alguma dúvida ou ideia?

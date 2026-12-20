@@ -1,0 +1,26 @@
+<section class="block tight" id="practice" aria-labelledby="practice-title">
+  <div class="wrap">
+    <div class="practice">
+      <div class="center">
+        <p class="eyebrow">{{ release_label }}</p>
+        <h2 class="section-title" id="practice-title">{{ t.practice.title }}</h2>
+      </div>
+      <div class="practice-choices" role="radiogroup" aria-labelledby="practice-title">
+        {%- assign scenes = "acoustic-piano,two-hands,free-play" | split: "," -%}
+        {%- for scene in t.practice.scenes %}
+          {%- assign name = scenes[forloop.index0] %}
+          <input type="radio" name="practice" id="show-{{ name }}" aria-controls="scene-{{ name }}"{% if forloop.first %} checked{% endif %}>
+          <label for="show-{{ name }}">{{ scene.label }}</label>
+          <div class="scene" id="scene-{{ name }}">
+            <div class="media">{% include shot.html kind="phone" name=name height=663 alt=scene.alt %}</div>
+            <div>
+              <h3>{{ scene.title }}</h3>
+              <p>{{ scene.text }}</p>
+              <p>{{ scene.detail }}</p>
+            </div>
+          </div>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>

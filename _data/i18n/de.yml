@@ -1,6 +1,6 @@
 meta:
   title: "PianoSprout – Tippe auf die leuchtende Taste. Spiel ein Lied, das du kennst."
-  description: "36 Lieder auf leuchtenden Tasten spielen oder eine Melodie summen und als Noten speichern. Für Kinder und Einsteiger, ohne Werbung. Optionales Premium-Jahresabo."
+  description: "Folge den leuchtenden Tasten auf iPhone oder iPad. Spiele 36 Lieder mit über 70 Instrumenten, importiere MIDI und MusicXML oder verwandle Summen in Noten. Ohne Werbung und Anmeldung."
   privacy_title: "Datenschutzerklärung – PianoSprout"
 nav:
   features: Funktionen
@@ -14,7 +14,7 @@ badge_alt: Laden im App Store
 hero:
   eyebrow: Ein Klavier für Kinder und Einsteiger
   title: "Tippe auf die leuchtende Taste. Spiel ein Lied, das du kennst."
-  lead: "Wähle auf dem iPhone oder iPad „Funkel, funkel, kleiner Stern“ und folge den leuchtenden Tasten. Du hast eine eigene Melodie im Kopf? Summe sie, hör sie dir auf dem Klavier an und spiel sie selbst."
+  lead: "Vom Kinderlied bis zur Beethoven-Sonate – wähle dein Lieblingsstück und folge den leuchtenden Tasten. Du kannst auch eigene MIDI- oder MusicXML-Dateien öffnen oder eine Melodie summen und sie auf dem iPhone oder iPad nachspielen."
   more: So funktioniert's
   facts: ["Kostenlos laden", "Keine Werbung", "Keine Anmeldung", "Offline spielen", "iPhone und iPad"]
 alt:
@@ -25,24 +25,44 @@ alt:
   rainbow: "Regenbogennoten: jede Note hat ihre Farbe, auf den Tasten und in den Noten"
   ipad: "iPad im Hochformat: der Notenständer zeigt Ode an die Freude in mehreren Zeilen"
 steps:
-  title: In drei Schritten zum ersten Lied
+  title: "In drei Schritten zum ersten Lied"
   items:
-    - title: Lied wählen
-      text: "36 eingebaute Lieder, die leichtesten zuerst – los geht's mit Funkel, funkel, kleiner Stern."
-    - title: Auf die leuchtende Taste tippen
+    - title: "Lied wählen"
+      text: "Wähle eines von 36 Stücken oder öffne deine importierten Noten."
+    - title: "Auf die leuchtende Taste tippen"
       text: "Die nächste Taste leuchtet lila, ihr Name steht darauf. Bei einer wiederholten Note siehst du, wie oft du drücken musst."
-    - title: Bis zum Ende spielen
-      text: "Mit automatischer Notenlänge klingt jeder Ton so lang wie notiert. Jedes fertige Lied endet mit einer kleinen Feier."
+    - title: "Spiel an derselben Stelle weiter"
+      text: "Die App merkt sich für jedes Stück, wo du aufgehört hast. Halte eine Note gedrückt, um einen kniffligen Takt zu wiederholen."
+practice:
+  preview: "Vorschau auf 2.6"
+  live: "Neu in 2.6"
+  title: "Vom Bildschirm ans Klavier"
+  scenes:
+    - label: "Am Klavier"
+      title: "Die Noten folgen deinem Spiel"
+      text: "Stell dein iPhone oder iPad aufs Notenpult. Wähle „Klavier“ (Beta) und tippe auf „Zuhören starten“. Spiel Ton für Ton und der violette Rahmen wandert mit."
+      detail: "Das Mikrofon erkennt einzelne Töne von E3 bis A5. Fehlt ein Ton, tippe ihn auf der kleinen Tastatur an und spiel weiter."
+      alt: "Ein violetter Rahmen markiert die aktuelle Note über einer kleinen Klaviatur"
+    - label: "Beide Hände"
+      title: "Erst einzeln, dann zusammen"
+      text: "Für Stücke wie Für Elise und den Kanon in D gibt es Noten für beide Hände. Wenn du die Melodie auf dem Bildschirm spielst, kann die App die Begleitung übernehmen."
+      detail: "Mit „Nur Noten“ kannst du blättern und Abschnitte wiederholen. Mit einem USB-MIDI-Keyboard spielst du Akkorde und übst mit einer oder beiden Händen."
+      alt: "„Nur Noten“ zeigt die rechte und die linke Hand in getrennten Zeilen"
+    - label: "Nochmal hören"
+      title: "Wie klang das gerade?"
+      text: "Tippe beim freien Spielen auf „Phrase behalten“. So hörst du die Noten der letzten rund 30 Sekunden kostenlos noch einmal."
+      detail: "Mit Premium kannst du Noten ändern, das Stück auf dem Gerät speichern oder als MIDI exportieren. Improvisationen sind von der iCloud-Notensynchronisierung ausgenommen."
+      alt: "„Phrase behalten“ zeigt die gespielten Noten und bietet eine Wiedergabe mit Klavierklang"
 notation:
   eyebrow: Notenzeile
   title: "Notensystem, Ziffern oder Buchstaben – Noten lesen, wie du willst"
   text: "Über den Tasten laufen die Noten mit, während du spielst. Die nächste Note ist lila, genau wie die Taste, die du drückst. Noch keine Noten lesen? Dann schalte auf Ziffern oder Buchstaben um."
   chips: [Notensystem, "Ziffern 1 2 3", "Buchstaben C D E"]
 songs:
-  eyebrow: 36 Lieder
-  title: "Die leichtesten zuerst, von Funkel, funkel bis zur Mondscheinsonate"
-  text: "Tippe über den Tasten auf den Liednamen. Zur Auswahl stehen Kinderlieder, Volkslieder, klassische Stücke und sechs Weihnachtslieder. Deine eigenen Stücke findest du oben unter „Meine Melodien“."
-  list: ["Funkel, funkel, kleiner Stern", "Mary hat ein kleines Lamm", "Jasminblüte", "Ode an die Freude", "Für Elise", "Mondscheinsonate"]
+  eyebrow: "36 Lieder"
+  title: "Von der Ode an die Freude bis zu Für Elise"
+  text: "Entdecke Kinderlieder, Volkslieder und klassische Stücke, die du schon immer spielen wolltest. Gesummte und gespeicherte Stücke findest du unter „Meine Melodien“."
+  list: ["Jasminblüte", "Ode an die Freude", "Für Elise", "Mondscheinsonate"]
 hum:
   eyebrow: "Summen in Noten (Beta)"
   title: "Spiel, was du gerade gesummt hast"
@@ -52,20 +72,23 @@ rainbow:
   title: "Noch nicht lesen? Die Taste an der Farbe erkennen."
   text: "Jeder Notenname hat seine eigene Farbe, auf den Tasten und in den Noten gleich. Für die Kleinsten, die noch nicht lesen können. Einschalten unter Einstellungen › Anzeige."
 who:
-  eyebrow: Wer spielt?
-  title: "Wähle, wer spielt – die App stellt sich darauf ein"
-  text: "Eine Karte beim ersten Start. Wähle, was am besten passt; ändern kannst du es später in den Einstellungen."
-  child_keys: [C, D, E]
+  eyebrow: "Vier Arten zu spielen"
+  title: "Wie möchtest du spielen?"
+  text: "Spiele mit deinem Kind, übe ein Lieblingsstück oder leg die Noten beiseite und erfinde deine eigene Melodie."
+  child_keys: ["C", "D", "E"]
   presets:
-    - name: Kleinkind
-      who: "Kann noch nicht lesen · Spielt nach Farben"
-      items: [Regenbogennoten, Jede Taste geht weiter, Jugendschutz an]
-    - name: Kind
+    - name: "Nach Farben"
+      who: "Zaubertasten · Spielt nach Farben"
+      items: ["Regenbogennoten", "Jede Taste spielt den nächsten Ton der Melodie", "Jugendschutz an"]
+    - name: "Nach Notennamen"
       who: "Lernt die Notennamen · Spielt nach Buchstaben"
-      items: ["Buchstaben, der Name auf jeder Taste", Jede Taste geht weiter, Jugendschutz an]
-    - name: Klavierschüler
+      items: ["Buchstaben, der Name auf jeder Taste", "Jede Taste geht weiter", "Jugendschutz an"]
+    - name: "Stück üben"
       who: "Lernt Noten lesen · Nur richtig geht weiter"
-      items: [Notensystem, "Nur richtige Tasten, mit Hinweis bei einer falschen", Notenlänge selbst bestimmen]
+      items: ["Notensystem", "Nur richtige Tasten, mit Hinweis bei einer falschen", "Einen Takt wiederholen"]
+    - name: "Frei spielen"
+      who: "Eigene Melodien erfinden"
+      items: ["Mehrere Tasten gleichzeitig", "Die App schreibt die Noten mit", "Über 70 Instrumente"]
 ipad:
   eyebrow: iPad
   title: Mehr Noten auf dem iPad
@@ -80,42 +103,51 @@ more:
 premium:
   eyebrow: "Optionales Jahresabo"
   title: "PianoSprout Premium"
-  text: "Mit der optionalen iCloud-Synchronisierung kannst du auf dem iPad weiterspielen, was du auf dem iPhone begonnen hast. Importiere beliebig viele Stücke und exportiere gesummte Melodien als MIDI-Dateien."
-  manage: "Unter Einstellungen › Eltern › Premium siehst du den Jahrespreis und kannst Käufe wiederherstellen. Das Abo verlängert sich jährlich, bis du es in deinem Apple Account kündigst."
+  text: "Mit Premium importierst du unbegrenzt Noten und exportierst gesummte Melodien als MIDI. Auf Wunsch synchronisierst du importierte Noten und gespeicherte Melodien aus deinem Summen über iCloud."
+  manage: "Den Jahrespreis und die Option zum Wiederherstellen von Käufen findest du unter Premium. Das Abo verlängert sich jährlich, bis du es in deinem Apple Account kündigst."
   terms: "Nutzungsbedingungen"
+  practice: "Übe ein Stück in einer anderen Tonart. Hakt es beim Üben mit „Nur richtige Tasten“ oder MIDI mehrmals an derselben Stelle, kann dir der Wochenbericht zwei Takte zum Üben vorschlagen."
+  path: "Einstellungen › Premium"
+  legacy: "Einstellungen › Eltern › Premium"
 safe:
   eyebrow: Für Eltern
   title: Sicher für Kinder
   text: "Ist der Jugendschutz aktiv, erscheint vor den Einstellungen, dem Import und Bearbeiten von Noten sowie dem Aufzeichnen einer Melodie eine Rechenaufgabe. Vor dem Öffnen von Premium erscheint sie immer."
   items: ["Keine Werbung", "Keine Anmeldung", "Stimme bleibt lokal", "Offline summen"]
   privacy: Datenschutzerklärung lesen
+  stand: "Bei aktiviertem Jugendschutz ist auch zum Öffnen des Notenpults die Bestätigung eines Erwachsenen erforderlich."
 faq:
-  title: Fragen und Antworten
+  title: "Fragen und Antworten"
   items:
     - q: "Was ist kostenlos?"
-      a: "Alle 36 Lieder, alle Instrumente, das Umwandeln von Summen in Noten und das lokale Speichern sind kostenlos. Du kannst außerdem fünf importierte Stücke gleichzeitig behalten. Lösche eines, um Platz zu schaffen."
+      a: "Alle 36 Stücke, über 70 Instrumente, leuchtende Tasten und der einfache Übungsverlauf sind kostenlos. Gesummte Melodien speicherst du kostenlos auf dem Gerät. Für MIDI und MusicXML gibt es zusammen fünf freie Importplätze. Gesummte Melodien belegen keinen davon."
     - q: "Wie wird aus Summen ein Notenblatt?"
-      a: "Tippe auf den Liednamen und oben rechts auf „Summen in Noten (Beta)“. Erlaube den Mikrofonzugriff und summe eine kurze Melodie, Ton für Ton. Du kannst auch eine Audiodatei auswählen."
+      a: "Tippe in der Bibliothek oben rechts auf „Summen in Noten“ (Beta). Erlaube den Mikrofonzugriff und summe einzelne Töne oder wähle eine Audiodatei. In 2.6 dürfen Aufnahmen oder ausgewählte Ausschnitte bis zu fünf Minuten lang sein."
     - q: "Wie importiere ich Noten?"
-      a: "Tippe auf den Liednamen und oben in der Liste auf „Lied importieren“. Wähle in „Dateien“ eine MIDI-, MusicXML- oder komprimierte MXL-Datei. Wähle eine Spur oder Stimme und speichere das Stück."
+      a: "Tippe in der Bibliothek auf „Lied importieren“. Wähle in der Dateien-App eine MIDI-, MusicXML- oder komprimierte MXL-Datei aus. Wähle eine Spur oder Stimme, prüfe die Vorschau und speichere sie."
     - q: "Wie spiele ich auf dem iPad weiter?"
-      a: "Melde dich auf beiden Geräten mit demselben iCloud-Account an. Aktiviere jeweils in Einstellungen › Eltern › Premium die iCloud-Synchronisierung. Importierte Stücke und gespeicherte Melodien werden synchronisiert. Aufnahmen und Übungsdaten bleiben auf dem Gerät."
+      a: "Melde dich auf beiden Geräten mit demselben iCloud-Account an und aktiviere jeweils unter Premium die Synchronisierung. Sie ist zunächst aus. Nur importierte Noten mit Originaldateien und gespeicherte Noten aus deinem Summen werden synchronisiert. Aufnahmen, Übungsverlauf und Improvisationen bleiben auf dem Gerät."
     - q: "Was passiert, wenn mein Abo endet?"
-      a: "Gespeicherte Stücke kannst du weiter spielen und bearbeiten. Synchronisierung und MIDI-Export pausieren. Sobald du weniger als fünf importierte Stücke hast, kannst du wieder kostenlos importieren."
+      a: "Gespeicherte Stücke kannst du auf diesem Gerät weiter spielen. Synchronisierung und MIDI-Export pausieren. Sobald du weniger als fünf importierte Stücke hast, kannst du wieder kostenlos importieren."
     - q: "Der Jugendschutz ist an. Wie schalte ich ihn aus?"
-      a: "Tippe auf ⚙, löse die Rechenaufgabe und schalte unter „Eltern“ den Jugendschutz aus."
-    - q: "Wie wähle ich „Wer spielt?“ noch einmal?"
-      a: "Einstellungen › Eltern › Wer spielt."
-    - q: Wie wechsle ich das Lied?
-      a: "Tippe über den Tasten auf den Liednamen und wähle ein Lied. Nach dem Ende eines Lieds kannst du auch auf „Weiter“ tippen."
+      a: "Öffne die Einstellungen, löse die Rechenaufgabe und schalte den Jugendschutz aus."
+      paths: "2.6 · Einstellungen › Mehr › Jugendschutz  /  2.5 · Einstellungen › Eltern › Jugendschutz"
+    - q: "Wie wechsle ich die Spielweise?"
+      a: "2.6 · Einstellungen › Mehr › Wie möchtest du spielen?  /  2.5 · Einstellungen › Eltern › Wer spielt"
+    - q: "Wie wechsle ich das Lied?"
+      a: "Tippe in 2.6 oben links auf die Notenliste, in 2.5 auf den Titel über der Tastatur. Wähle ein Stück, um zur Tastatur zurückzukehren."
     - q: "Ich drücke eine Taste, aber die Noten gehen nicht weiter."
       a: "Steht die Spielkontrolle auf „Nur richtige Tasten“, geht es nur mit der leuchtenden Taste weiter. Wähle unter Einstellungen › Spielen „Jede Taste geht weiter“, damit jede Taste zählt."
     - q: "Wie übe ich einen einzelnen Takt?"
       a: "Halte eine Note über der Tastatur gedrückt, um ihren Takt zu wiederholen. Halte eine Note in diesem Abschnitt erneut gedrückt, um die Wiederholung zu beenden."
-    - q: Ich höre nichts.
+    - q: "Ich höre nichts."
       a: "Prüfe die Lautstärke. PianoSprout spielt auch im Stummmodus, und Bluetooth-Kopfhörer funktionieren."
-    - q: Auf welchen Geräten läuft die App?
+    - q: "Auf welchen Geräten läuft die App?"
       a: "iPhone und iPad mit iOS 15.6 oder neuer. Auf dem iPhone im Querformat, auf dem iPad im Quer- oder Hochformat."
+    - q: "2.6 · Nimmt die App mein Klavierspiel auf?"
+      a: "Im Modus Klavier wird das Mikrofon erst nach „Taste testen“ oder „Zuhören starten“ aktiviert. Klavierklänge werden auf dem Gerät in Echtzeit erkannt, weder gespeichert noch hochgeladen. Zum Lesen, für die Bildschirmtasten und für USB-MIDI ist kein Mikrofon nötig."
+    - q: "2.6 · Kann ich am Klavier Akkorde spielen?"
+      a: "Schließe für Akkorde ein USB-MIDI-Keyboard an. Im Modus „Klavier“ (Beta) erkennt das Mikrofon einzelne Töne von E3 bis A5. Umgebungsgeräusche oder nachklingende Töne bei gedrücktem Pedal können die Erkennung stören."
 contact:
   email: Schreib uns eine E-Mail
   title: Noch eine Frage oder eine Idee?
