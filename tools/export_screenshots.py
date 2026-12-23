@@ -4,11 +4,13 @@
     python3 tools/export_screenshots.py <raw>
 
 Use a folder per language with the selected screenshots under iphone-6.9/
-and ipad-13/. For the 2.5 library and humming screens, use the unframed
+and ipad-13/. For the library and humming screens, use the unframed
 iPhone captures as 03-songs.png and hum-to-score.png. Older sets without
 hum-to-score.png leave both of these screens unchanged.
 
-For just the 2.6 practice gallery, use --practice-only with acoustic-piano.png,
+Include tracks.png for the imported accompaniment guide to show how
+the player and the app split the parts. For just the 2.6 practice gallery,
+use --practice-only with acoustic-piano.png,
 two-hands.png and free-play.png under each language's iphone-6.9/ folder.
 These are unframed 2532 x 1170 captures from the app.
 
@@ -27,6 +29,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
@@ -75,18 +78,20 @@ body {{ margin: 0; width: 1200px; height: 630px; overflow: hidden; background: r
 .text {{ position: absolute; left: 72px; top: 0; bottom: 0; width: 470px; display: flex; flex-direction: column; justify-content: center; }}
 .brand {{ display: flex; align-items: center; gap: 14px; font-size: 30px; font-weight: 650; }}
 .brand img {{ width: 52px; height: 52px; border-radius: 12px; box-shadow: 0 0 0 1px rgba(0,0,0,.12); }}
-h1 {{ margin: 28px 0 0; font-size: 50px; line-height: 1.18; font-weight: 750; letter-spacing: -.01em; word-break: keep-all; overflow-wrap: anywhere; }}
-.phone {{ position: absolute; left: 590px; top: 160px; width: 680px; padding: 13px; border-radius: 46px; background: #0B0B0E;
+h1 {{ margin: 28px 0 0; font-size: 50px; line-height: 1.18; font-weight: 750; letter-spacing: -.01em; word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance; }}
+h1:lang(ja) {{ font-size: 44px; word-break: auto-phrase; }}
+.phone {{ position: absolute; left: 558px; top: 171px; width: 568px; padding: 13px; border-radius: 46px; background: #0B0B0E;
   box-shadow: 0 2px 4px rgba(29,27,38,.08), 0 30px 60px -20px rgba(60,40,120,.35); }}
 .phone img {{ display: block; width: 100%; border-radius: 34px; }}
-</style><body><div class="text"><div class="brand"><img src="file://{icon}">{html.escape(name)}</div><h1>{html.escape(title)}</h1></div>
-<div class="phone"><img src="file://{shot}"></div></body></html>"""
+</style><body><div class="text"><div class="brand"><img src="{Path(icon).as_uri()}">{html.escape(name)}</div><h1>{html.escape(title)}</h1></div>
+<div class="phone"><img src="{Path(shot).resolve(strict=True).as_uri()}"></div></body></html>"""
     with tempfile.TemporaryDirectory() as tmp:
         page_path = os.path.join(tmp, "og.html")
         png = os.path.join(tmp, "og.png")
         with open(page_path, "w", encoding="utf-8") as f:
             f.write(page)
-        subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files",
+        subprocess.run([CHROME, "--headless=new", f"--user-data-dir={tmp}/profile", "--disable-background-networking",
+                        "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files",
                         "--force-device-scale-factor=1", "--window-size=1200,630", "--virtual-time-budget=3000",
                         f"--screenshot={png}", "file://" + page_path], check=True, capture_output=True)
         subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "85", png, "--out", dst],
@@ -121,6 +126,8 @@ def main():
         if not has_library and not args.practice_only:
             print(code, "no hum-to-score.png, keeping the current library and humming screens")
         phones = PRACTICE if args.practice_only else IPHONE + (LIBRARY if has_library else [])
+        if not args.practice_only and os.path.isfile(os.path.join(src, "iphone-6.9", "tracks.png")):
+            phones.append("tracks")
         for name in phones:
             png = os.path.join(src, "iphone-6.9", name + ".png")
             for w in (1434, 717):

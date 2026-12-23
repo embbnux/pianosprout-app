@@ -50,8 +50,19 @@ layout: base
 
 <section class="block tight" id="features">
   <div class="wrap">
+    <div class="feature flip" id="accompaniment">
+      <div class="media">{% include shot.html kind="phone" name="tracks" alt=t.backing.alt %}</div>
+      <div class="text">
+        <p class="eyebrow">{{ t.more[2].title }}</p>
+        <h2>{{ t.backing.title }}</h2>
+        <p>{{ t.backing.text }}</p>
+        <ul class="chips">{% for role in t.backing.roles %}<li>{{ role }}</li>{% endfor %}</ul>
+        <p>{{ t.backing.detail }}</p>
+      </div>
+    </div>
+
     <div class="feature">
-      <div class="media">{% include shot.html kind="phone" name="03-songs" height=663 alt=t.alt.songs %}</div>
+      <div class="media">{% include shot.html kind="phone" name="03-songs" alt=t.alt.songs %}</div>
       <div class="text">
         <p class="eyebrow">{{ t.songs.eyebrow }}</p>
         <h2>{{ t.songs.title }}</h2>
@@ -61,7 +72,7 @@ layout: base
     </div>
 
     <div class="feature flip">
-      <div class="media">{% include shot.html kind="phone" name="hum-to-score" height=663 alt=t.alt.hum %}</div>
+      <div class="media">{% include shot.html kind="phone" name="hum-to-score" alt=t.alt.hum %}</div>
       <div class="text">
         <p class="eyebrow">{{ t.hum.eyebrow }}</p>
         <h2>{{ t.hum.title }}</h2>
@@ -157,6 +168,7 @@ layout: base
       </div>
       <div>
         <p>{{ t.premium.text }}</p>
+        <p>{{ t.premium.tracks }}</p>
         <p><strong>{{ release_label }}</strong> · {{ t.premium.practice }}</p>
         <p>{{ t.premium.manage }}</p>
         <p class="settings-path">2.6 · {{ t.premium.path }}<br>2.5 · {{ t.premium.legacy }}</p>

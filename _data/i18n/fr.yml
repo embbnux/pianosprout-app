@@ -1,6 +1,6 @@
 meta:
   title: "PianoSprout – Appuyez sur la touche qui s'allume. Jouez un air que vous connaissez."
-  description: "Suivez les touches éclairées sur iPhone et iPad. Jouez 36 morceaux avec plus de 70 instruments, importez vos partitions MIDI ou MusicXML et fredonnez un air pour le transcrire. Sans publicité ni inscription."
+  description: "Jouez 36 morceaux sur les touches éclairées. Importez un fichier MIDI ou MusicXML à parties séparées et choisissez une piste d’accompagnement gratuite. Le mode Piano acoustique (bêta) vous suit note à note."
   privacy_title: "Politique de confidentialité – PianoSprout"
 nav:
   features: Fonctions
@@ -14,16 +14,16 @@ badge_alt: Télécharger dans l'App Store
 hero:
   eyebrow: Un piano pour les enfants et les débutants
   title: "Appuyez sur la touche qui s'allume. Jouez un air que vous connaissez."
-  lead: "D’une comptine à une sonate de Beethoven, choisissez un morceau et suivez les touches éclairées. Importez vos partitions MIDI ou MusicXML, ou fredonnez un air pour en jouer les notes sur votre iPhone ou iPad."
+  lead: "Jouez « Ah ! vous dirai-je, maman » à l’écran avec l’accompagnement de l’app. Au piano, essayez le mode Piano acoustique (bêta). La partition avance note par note."
   more: Voir comment ça marche
   facts: ["Téléchargement gratuit", "Sans publicité", "Sans inscription", "Jeu hors ligne", "iPhone et iPad"]
 alt:
   hero: "PianoSprout sur iPhone : une portée au-dessus du clavier, la touche à jouer s'allume en violet"
   notation: "La ligne de partition au-dessus des touches, en lettres"
-  songs: "Bibliothèque avec le bouton Importer un morceau, Mes mélodies et les morceaux inclus"
-  hum: "Les huit notes d’un air fredonné au-dessus du clavier pour écouter, corriger et jouer"
+  songs: "Le bouton « Importer un morceau » et un morceau avec accompagnement dans la bibliothèque"
+  hum: "Trois notes d’un air fredonné et le clavier pour les corriger"
   rainbow: "Notes arc-en-ciel : une couleur par note, sur les touches et la partition"
-  ipad: "iPad en portrait : le pupitre affiche l'Ode à la joie sur plusieurs lignes"
+  ipad: "Sur l’iPad en mode portrait, la partition à deux mains s’étend sur plusieurs lignes"
 steps:
   title: "Trois étapes pour un premier morceau"
   items:
@@ -46,7 +46,7 @@ practice:
     - label: "À deux mains"
       title: "Une main à la fois, puis les deux"
       text: "Certains morceaux, comme la Lettre à Élise et le Canon en ré, ont une partie pour chaque main. L’app peut jouer l’accompagnement pendant que vous jouez la mélodie à l’écran."
-      detail: "« Partition seule » permet de parcourir la partition et de répéter un passage. Branchez un clavier MIDI en USB pour jouer des accords et travailler les mains séparées ou ensemble."
+      detail: "« Partition seule » permet de tourner les pages ou de répéter un passage. Sur un clavier MIDI USB, jouez des accords et travaillez gratuitement chaque main ou les deux sur cinq morceaux inclus."
       alt: "En mode Partition seule, les mains droite et gauche ont chacune leur ligne"
     - label: "Réécoute"
       title: "Retrouvez l’air que vous venez de jouer"
@@ -58,6 +58,12 @@ notation:
   title: "Portée, chiffres ou lettres : lisez la musique à votre façon"
   text: "La partition défile au-dessus des touches pendant que vous jouez. La prochaine note est violette, comme la touche à jouer. Pas encore à l'aise avec la portée ? Passez aux chiffres ou aux lettres."
   chips: [Portée, "Chiffres 1 2 3", "Lettres C D E"]
+backing:
+  title: "Jouez la main droite, l’app joue la gauche"
+  text: "Touchez « Importer un morceau ». Si chaque main a sa propre partie, ouvrez « Configurer les pistes ». Écoutez les parties une à une, puis répartissez les rôles."
+  roles: ["Main droite · Je joue", "Main gauche · Accompagnement"]
+  detail: "Touchez « Écouter ensemble », enregistrez et jouez sur le clavier à l’écran. Une piste d’accompagnement est gratuite. L’accompagnement s’interrompt quand le micro écoute le piano."
+  alt: "Pistes MusicXML avec la main droite à jouer et la main gauche en accompagnement. Les cordes et la basse sont coupées."
 songs:
   eyebrow: "36 morceaux"
   title: "De l’Ode à la joie à la Lettre à Élise"
@@ -104,6 +110,7 @@ premium:
   eyebrow: "Abonnement annuel facultatif"
   title: "PianoSprout Premium"
   text: "Premium permet d’importer des partitions sans limite et d’exporter vos airs fredonnés en MIDI. Activez iCloud si vous souhaitez synchroniser vos partitions importées et les transcriptions que vous avez sauvegardées."
+  tracks: "Une fois les parties attribuées aux deux mains dans une partition importée, changez de main en cours de jeu ou jouez à deux mains sur un clavier MIDI. Ajoutez plusieurs pistes d’accompagnement et réglez ou coupez le son de chacune."
   manage: "Ouvrez Premium pour connaître le tarif local ou restaurer vos achats. L’abonnement se renouvelle chaque année jusqu’à sa résiliation dans votre compte Apple."
   terms: "Conditions d’utilisation"
   practice: "Transposez un morceau dans une autre tonalité. Si vous butez sur le même passage au fil des séances en mode « Seulement les bonnes touches » ou en MIDI, le bilan hebdomadaire peut vous proposer deux mesures à travailler."
@@ -120,7 +127,7 @@ faq:
   title: "Questions et réponses"
   items:
     - q: "Qu’est-ce qui est gratuit ?"
-      a: "Les 36 morceaux, plus de 70 instruments, le guidage lumineux et l’historique de base sont gratuits. Vous pouvez sauvegarder les airs fredonnés sur cet appareil et garder jusqu’à cinq partitions importées au total, MIDI et MusicXML confondus. Les airs fredonnés ne comptent pas dans cette limite."
+      a: "Les 36 morceaux, plus de 70 instruments, le guidage lumineux et l’historique de base sont gratuits. Vous pouvez sauvegarder les airs fredonnés sur cet appareil et garder jusqu’à cinq partitions importées au total, MIDI et MusicXML confondus. Les airs fredonnés ne comptent pas dans cette limite. Le mode Piano acoustique (bêta) et l’entrée MIDI USB sont également gratuits."
     - q: "Comment transcrire un air fredonné ?"
       a: "Dans la bibliothèque, touchez « Du chant à la partition » (bêta) en haut à droite. Autorisez le micro et fredonnez une note à la fois ou choisissez un fichier audio. La version 2.6 accepte les enregistrements ou extraits de cinq minutes maximum."
     - q: "Comment importer une partition ?"

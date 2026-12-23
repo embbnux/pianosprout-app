@@ -1,6 +1,6 @@
 meta:
   title: "PianoSprout – Tippe auf die leuchtende Taste. Spiel ein Lied, das du kennst."
-  description: "Folge den leuchtenden Tasten auf iPhone oder iPad. Spiele 36 Lieder mit über 70 Instrumenten, importiere MIDI und MusicXML oder verwandle Summen in Noten. Ohne Werbung und Anmeldung."
+  description: "36 Stücke mit leuchtenden Tasten. Wähle in MIDI- oder MusicXML-Dateien mit getrennten Stimmen eine kostenlose Begleitspur. Am Klavier (Beta) folgen die Noten deinem Spiel Ton für Ton."
   privacy_title: "Datenschutzerklärung – PianoSprout"
 nav:
   features: Funktionen
@@ -14,16 +14,16 @@ badge_alt: Laden im App Store
 hero:
   eyebrow: Ein Klavier für Kinder und Einsteiger
   title: "Tippe auf die leuchtende Taste. Spiel ein Lied, das du kennst."
-  lead: "Vom Kinderlied bis zur Beethoven-Sonate – wähle dein Lieblingsstück und folge den leuchtenden Tasten. Du kannst auch eigene MIDI- oder MusicXML-Dateien öffnen oder eine Melodie summen und sie auf dem iPhone oder iPad nachspielen."
+  lead: "Spiel „Funkel, funkel, kleiner Stern“ auf dem Bildschirm. Die App begleitet dich. Am eigenen Klavier folgt dir die App im Modus „Klavier“ (Beta) Ton für Ton."
   more: So funktioniert's
   facts: ["Kostenlos laden", "Keine Werbung", "Keine Anmeldung", "Offline spielen", "iPhone und iPad"]
 alt:
   hero: "PianoSprout auf dem iPhone: Noten über der Tastatur, die nächste Taste leuchtet lila"
   notation: "Die Notenzeile über den Tasten in Buchstaben"
-  songs: "Liedauswahl mit „Lied importieren“, einer Melodie unter „Meine Melodien“ und den enthaltenen Liedern"
-  hum: "Acht Noten einer gesummten Melodie über der Tastatur zum Anhören, Ändern und Nachspielen"
+  songs: "Die Bibliothek mit „Lied importieren“ und dem Hinweis auf die Begleitung bei „Funkel, funkel, kleiner Stern“"
+  hum: "Drei Noten einer gesummten Melodie und die Tastatur zum Korrigieren"
   rainbow: "Regenbogennoten: jede Note hat ihre Farbe, auf den Tasten und in den Noten"
-  ipad: "iPad im Hochformat: der Notenständer zeigt Ode an die Freude in mehreren Zeilen"
+  ipad: "iPad im Hochformat mit mehreren Notenzeilen für beide Hände"
 steps:
   title: "In drei Schritten zum ersten Lied"
   items:
@@ -46,7 +46,7 @@ practice:
     - label: "Beide Hände"
       title: "Erst einzeln, dann zusammen"
       text: "Für Stücke wie Für Elise und den Kanon in D gibt es Noten für beide Hände. Wenn du die Melodie auf dem Bildschirm spielst, kann die App die Begleitung übernehmen."
-      detail: "Mit „Nur Noten“ kannst du blättern und Abschnitte wiederholen. Mit einem USB-MIDI-Keyboard spielst du Akkorde und übst mit einer oder beiden Händen."
+      detail: "Mit „Nur Noten“ kannst du blättern und Abschnitte wiederholen. Auf einem USB-MIDI-Keyboard spielst du Akkorde und übst fünf mitgelieferte Stücke kostenlos mit einer oder beiden Händen."
       alt: "„Nur Noten“ zeigt die rechte und die linke Hand in getrennten Zeilen"
     - label: "Nochmal hören"
       title: "Wie klang das gerade?"
@@ -58,6 +58,12 @@ notation:
   title: "Notensystem, Ziffern oder Buchstaben – Noten lesen, wie du willst"
   text: "Über den Tasten laufen die Noten mit, während du spielst. Die nächste Note ist lila, genau wie die Taste, die du drückst. Noch keine Noten lesen? Dann schalte auf Ziffern oder Buchstaben um."
   chips: [Notensystem, "Ziffern 1 2 3", "Buchstaben C D E"]
+backing:
+  title: "Du spielst rechts, die App übernimmt links"
+  text: "Tippe auf „Lied importieren“. Sind die Stimmen für beide Hände getrennt, hör dir unter „Spuren auswählen“ jede einzeln an und leg die Rollen fest."
+  roles: ["Rechte Hand · Ich spiele", "Linke Hand · Begleitung"]
+  detail: "Tippe auf „Zusammen anhören“, speichere das Stück und spiel auf dem Bildschirm mit. Eine Begleitspur ist kostenlos. Die Begleitung pausiert, solange das Mikrofon zuhört."
+  alt: "MusicXML-Spuren für die rechte Hand zum Selbstspielen und die linke als Begleitung. Streicher und Bass sind stumm."
 songs:
   eyebrow: "36 Lieder"
   title: "Von der Ode an die Freude bis zu Für Elise"
@@ -104,6 +110,7 @@ premium:
   eyebrow: "Optionales Jahresabo"
   title: "PianoSprout Premium"
   text: "Mit Premium importierst du unbegrenzt Noten und exportierst gesummte Melodien als MIDI. Auf Wunsch synchronisierst du importierte Noten und gespeicherte Melodien aus deinem Summen über iCloud."
+  tracks: "Ordne in importierten Stücken beiden Händen eine Stimme zu. Dann kannst du beim Üben die Hand wechseln oder auf einem MIDI-Keyboard mit beiden Händen spielen. Mehrere Begleitspuren lassen sich einzeln regeln oder stummschalten."
   manage: "Den Jahrespreis und die Option zum Wiederherstellen von Käufen findest du unter Premium. Das Abo verlängert sich jährlich, bis du es in deinem Apple Account kündigst."
   terms: "Nutzungsbedingungen"
   practice: "Übe ein Stück in einer anderen Tonart. Hakt es beim Üben mit „Nur richtige Tasten“ oder MIDI mehrmals an derselben Stelle, kann dir der Wochenbericht zwei Takte zum Üben vorschlagen."
@@ -120,7 +127,7 @@ faq:
   title: "Fragen und Antworten"
   items:
     - q: "Was ist kostenlos?"
-      a: "Alle 36 Stücke, über 70 Instrumente, leuchtende Tasten und der einfache Übungsverlauf sind kostenlos. Gesummte Melodien speicherst du kostenlos auf dem Gerät. Für MIDI und MusicXML gibt es zusammen fünf freie Importplätze. Gesummte Melodien belegen keinen davon."
+      a: "Alle 36 Stücke, über 70 Instrumente, leuchtende Tasten und der einfache Übungsverlauf sind kostenlos. Gesummte Melodien speicherst du kostenlos auf dem Gerät. Für MIDI und MusicXML gibt es zusammen fünf freie Importplätze. Gesummte Melodien belegen keinen davon. Auch „Klavier“ (Beta) und die Eingabe per USB-MIDI sind kostenlos."
     - q: "Wie wird aus Summen ein Notenblatt?"
       a: "Tippe in der Bibliothek oben rechts auf „Summen in Noten“ (Beta). Erlaube den Mikrofonzugriff und summe einzelne Töne oder wähle eine Audiodatei. In 2.6 dürfen Aufnahmen oder ausgewählte Ausschnitte bis zu fünf Minuten lang sein."
     - q: "Wie importiere ich Noten?"

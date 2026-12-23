@@ -12,11 +12,14 @@
           <input type="radio" name="practice" id="show-{{ name }}" aria-controls="scene-{{ name }}"{% if forloop.first %} checked{% endif %}>
           <label for="show-{{ name }}">{{ scene.label }}</label>
           <div class="scene" id="scene-{{ name }}">
-            <div class="media">{% include shot.html kind="phone" name=name height=663 alt=scene.alt %}</div>
+            <div class="media">{% include shot.html kind="phone" name=name alt=scene.alt %}</div>
             <div>
               <h3>{{ scene.title }}</h3>
               <p>{{ scene.text }}</p>
               <p>{{ scene.detail }}</p>
+              {%- if name == "two-hands" %}
+              <p><a href="#accompaniment">{{ t.more[2].title }} <span aria-hidden="true">↓</span></a></p>
+              {%- endif %}
             </div>
           </div>
         {%- endfor %}

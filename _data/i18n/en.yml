@@ -1,6 +1,6 @@
 meta:
   title: "PianoSprout – Tap the glowing key. Play a song you know."
-  description: "Follow the glowing keys on iPhone or iPad. Play 36 songs with over 70 instruments, import MIDI and MusicXML scores, or turn a hum into sheet music. No ads or sign-up."
+  description: "Play 36 songs on glowing keys. Import a MIDI or MusicXML score with separate parts and pick one free backing track. Acoustic piano (Beta) follows single notes."
   privacy_title: "Privacy Policy – PianoSprout"
 nav:
   features: Features
@@ -14,16 +14,16 @@ badge_alt: Download on the App Store
 hero:
   eyebrow: A piano for children and beginners
   title: "Tap the glowing key. Play a song you know."
-  lead: "Pick a favorite, from a nursery rhyme to a Beethoven sonata, and follow the glowing keys on iPhone or iPad. Bring your own MIDI or MusicXML score, or hum a tune and play it back on the piano."
+  lead: "Play Twinkle, Twinkle, Little Star on screen while the app accompanies you. At your piano, try Acoustic piano (Beta) and watch the score follow you one note at a time."
   more: See how it works
   facts: ["Free download", "No ads", "No sign-up", "Play offline", "iPhone and iPad"]
 alt:
   hero: "PianoSprout on iPhone: a staff above the keyboard, and the key to play glowing purple"
   notation: "The score line above the keys in letters"
-  songs: "Song library showing Import Song, a tune saved in My melodies and the built-in songs"
-  hum: "Eight notes from a hummed tune above the keyboard, ready to hear, edit or play"
+  songs: "The song library with Import Song and a backing part marked for Twinkle, Twinkle, Little Star"
+  hum: "Three notes from a hummed tune and the keyboard for correcting them"
   rainbow: "Rainbow notes: one color per note on the keys and the score"
-  ipad: "iPad in portrait: the music stand shows Ode to Joy across several lines"
+  ipad: "An iPad in portrait showing both hands across several lines of Twinkle, Twinkle, Little Star"
 steps:
   title: "Three steps to your first song"
   items:
@@ -46,7 +46,7 @@ practice:
     - label: "Two hands"
       title: "Learn one hand at a time"
       text: "Pieces like Für Elise and Canon in D have parts for both hands. When you play the melody on screen, the app can play the accompaniment."
-      detail: "Choose Score only to browse or loop a passage. Connect a USB MIDI keyboard to play chords and practice either hand or both together."
+      detail: "Choose Score only to browse or loop a passage. A USB MIDI keyboard lets you play chords and practice either hand or both for free on five built-in arrangements."
       alt: "Score only view with separate lines for the right and left hands"
     - label: "Replay"
       title: "Hear what you just played"
@@ -58,6 +58,12 @@ notation:
   title: "Staff, numbers or letters. Read music your way."
   text: "Sheet music runs above the keys and scrolls as you play. The next note is purple, just like the key to press. Not reading the staff yet? Switch to numbers or letters."
   chips: [Staff, "Numbers 1 2 3", "Letters C D E"]
+backing:
+  title: "Play the right hand. Let the app play the left."
+  text: "Tap “Import Song” in the library. If the hands have separate parts, tap “Configure tracks”. Listen to each part and choose who plays it."
+  roles: ["Right hand · I'll play", "Left hand · App plays"]
+  detail: "Tap “Play together” to hear both parts, then save and play on screen. One backing track is free. The backing pauses when the microphone is listening."
+  alt: "MusicXML tracks with Piano Right set to “I'll play”, Piano Left set to “App plays”, and the strings and bass muted"
 songs:
   eyebrow: "36 songs"
   title: "From Ode to Joy to Für Elise"
@@ -104,6 +110,7 @@ premium:
   eyebrow: "Optional annual subscription"
   title: "PianoSprout Premium"
   text: "Premium includes unlimited score imports and MIDI export for hummed melodies. Turn on optional iCloud sync to share imported scores and saved humming transcriptions across your devices."
+  tracks: "Pair the hands in an imported score to switch hands as you practice or play both on a MIDI keyboard. Add several backing tracks and adjust or mute each one."
   manage: "Open Premium for local pricing or to restore purchases. The subscription renews annually until you cancel in your Apple Account."
   terms: "Terms of Use"
   practice: "Transpose a piece to a different key. If you keep getting stuck in the same spot across sessions with Only correct keys or MIDI, your weekly report can suggest two measures to practice."
@@ -120,7 +127,7 @@ faq:
   title: "Questions and answers"
   items:
     - q: "What can I do for free?"
-      a: "All 36 songs, over 70 instruments, guided play and basic practice history are free. You can save hummed melodies on this device and keep up to five imported MIDI or MusicXML scores in total. Hummed tunes don’t count toward that limit."
+      a: "All 36 songs, over 70 instruments, guided play and basic practice history are free. You can save hummed melodies on this device and keep up to five imported MIDI or MusicXML scores in total. Hummed tunes don’t count toward that limit. Acoustic piano (Beta) and USB MIDI input are free too."
     - q: "How do I turn a hum into notes?"
       a: "Open the library and tap Hum to sheet music (Beta) at the top right. Allow microphone access and hum one note at a time, or choose an audio file. Version 2.6 accepts recordings or selected clips up to five minutes long."
     - q: "How do I import a score?"

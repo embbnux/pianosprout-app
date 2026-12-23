@@ -1,6 +1,6 @@
 meta:
   title: "PianoSprout – Toca la tecla que se ilumina y suena una canción que conoces"
-  description: "Sigue las teclas iluminadas en tu iPhone o iPad. Toca 36 canciones con más de 70 instrumentos, importa partituras MIDI y MusicXML o convierte un tarareo en notas. Sin anuncios ni registro."
+  description: "Toca 36 canciones con teclas iluminadas. Elige gratis una pista de acompañamiento en partituras MIDI o MusicXML con partes separadas. Piano acústico (beta) te sigue nota a nota."
   privacy_title: "Política de privacidad – PianoSprout"
 nav:
   features: Funciones
@@ -14,16 +14,16 @@ badge_alt: Descargar en el App Store
 hero:
   eyebrow: Un piano para niños y principiantes
   title: "Toca la tecla que se ilumina y suena una canción que conoces"
-  lead: "Desde una canción infantil hasta una sonata de Beethoven, elige lo que te apetezca tocar y sigue las teclas iluminadas. También puedes importar partituras MIDI o MusicXML, o tararear una melodía y tocarla en tu iPhone o iPad."
+  lead: "Toca «Estrellita, ¿dónde estás?» en la pantalla y la app te acompaña. En tu piano, prueba el modo Piano acústico (beta). La partitura avanza nota a nota."
   more: Mira cómo funciona
   facts: ["Descarga gratuita", "Sin anuncios", "Sin registro", "Toca sin conexión", "iPhone y iPad"]
 alt:
   hero: "PianoSprout en iPhone: un pentagrama sobre el teclado y la tecla que toca, iluminada en violeta"
   notation: "La línea de partitura sobre las teclas, en letras"
-  songs: "Biblioteca con Importar canción, una pieza guardada en Mis melodías y las canciones incluidas"
-  hum: "Ocho notas de una melodía tarareada sobre el teclado para escuchar, corregir y tocar"
+  songs: "Biblioteca con el botón «Importar canción» y una canción con acompañamiento"
+  hum: "Tres notas de una melodía tarareada y el teclado para corregirlas"
   rainbow: "Notas arcoíris: un color por nota en las teclas y en la partitura"
-  ipad: "iPad en vertical: el atril muestra el Himno a la alegría en varias líneas"
+  ipad: "Partitura para ambas manos en varias líneas en un iPad en vertical"
 steps:
   title: "Tres pasos para tu primera canción"
   items:
@@ -46,7 +46,7 @@ practice:
     - label: "Dos manos"
       title: "Primero una mano, luego las dos"
       text: "Algunas piezas, como Para Elisa y el Canon en re, tienen partes para las dos manos. Si tocas la melodía en pantalla, la app puede encargarse del acompañamiento."
-      detail: "En «Solo partitura» puedes pasar páginas y repetir un pasaje. Conecta un teclado MIDI por USB para tocar acordes y practicar con una mano o con las dos."
+      detail: "En «Solo partitura» puedes pasar páginas y repetir un pasaje. Con un teclado MIDI por USB puedes tocar acordes y practicar gratis con una mano o con las dos en cinco piezas incluidas."
       alt: "Vista Solo partitura con una línea para la mano derecha y otra para la izquierda"
     - label: "Volver a oír"
       title: "Escucha la frase que acabas de tocar"
@@ -58,6 +58,12 @@ notation:
   title: "Pentagrama, números o letras: lee música a tu manera"
   text: "La partitura avanza sobre las teclas mientras tocas. La siguiente nota es violeta, igual que la tecla que hay que pulsar. ¿Todavía no lees pentagrama? Cambia a números o letras."
   chips: [Pentagrama, "Números 1 2 3", "Letras C D E"]
+backing:
+  title: "Toca con la derecha y deja la izquierda a la app"
+  text: "Pulsa «Importar canción». Si cada mano tiene su propia parte, abre «Configurar pistas». Escucha cada parte y elige quién la toca."
+  roles: ["Mano derecha · Toco yo", "Mano izquierda · Toca la app"]
+  detail: "Pulsa «Escuchar juntas», guarda la partitura y toca en la pantalla. Puedes elegir una pista de acompañamiento gratis. El acompañamiento se pausa mientras el micrófono escucha el piano."
+  alt: "Pistas de MusicXML con la mano derecha para ti y la izquierda para la app. Las cuerdas y el bajo están silenciados."
 songs:
   eyebrow: "36 canciones"
   title: "Del Himno a la alegría a Para Elisa"
@@ -104,6 +110,7 @@ premium:
   eyebrow: "Suscripción anual opcional"
   title: "PianoSprout Premium"
   text: "Premium te permite importar partituras sin límite y exportar tus tarareos en MIDI. Si activas iCloud, puedes sincronizar las partituras importadas y las transcripciones que hayas guardado."
+  tracks: "Asigna las partes de una partitura importada a cada mano para cambiar de mano mientras practicas o tocar con ambas en un teclado MIDI. Añade varias pistas de acompañamiento y ajusta el volumen de cada una o silénciala."
   manage: "En Premium puedes consultar el precio local y restaurar tus compras. La suscripción se renueva cada año hasta que la canceles en tu cuenta de Apple."
   terms: "Condiciones de uso"
   practice: "Cambia la tonalidad de una pieza. Si te atascas en el mismo pasaje en varias sesiones con «Solo teclas correctas» o MIDI, el informe semanal puede proponerte dos compases para practicar."
@@ -120,7 +127,7 @@ faq:
   title: "Preguntas frecuentes"
   items:
     - q: "¿Qué puedo hacer gratis?"
-      a: "Las 36 canciones, los más de 70 instrumentos, las teclas iluminadas y el historial básico son gratis. Puedes guardar los tarareos en tu dispositivo y conservar hasta cinco partituras importadas en total entre MIDI y MusicXML. Los tarareos no ocupan ese espacio."
+      a: "Las 36 canciones, los más de 70 instrumentos, las teclas iluminadas y el historial básico son gratis. Puedes guardar los tarareos en tu dispositivo y conservar hasta cinco partituras importadas en total entre MIDI y MusicXML. Los tarareos no ocupan ese espacio. El modo Piano acústico (beta) y la entrada MIDI por USB también son gratis."
     - q: "¿Cómo convierto un tarareo en partitura?"
       a: "Pulsa «Del tarareo a la partitura» (beta) arriba a la derecha en la biblioteca. Permite el acceso al micrófono y tararea una nota cada vez o elige un archivo de audio. La versión 2.6 admite grabaciones o fragmentos de hasta cinco minutos."
     - q: "¿Cómo importo mis partituras?"

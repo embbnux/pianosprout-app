@@ -15,13 +15,18 @@ Built by GitHub Pages with Jekyll from the `main` branch.
 
 ## Version 2.6
 
-Keep `release_26_live` in `_config.yml` set to `false` until 2.6 is available on the App Store.
-Set it to `true` after release to change the preview labels in all nine languages.
+Version 2.6 is available on the App Store. Keep `release_26_live: true` in `_config.yml`.
+Link to `#practice` for acoustic piano, two-hand practice and replay, or
+`#accompaniment` for the guide to choosing a backing part in an imported score.
+Both links work on every language's home page.
 The 2.5 help paths remain available for people who have yet to update.
 
 To refresh just the three practice examples, place the unframed iPhone captures
 `acoustic-piano.png`, `two-hands.png` and `free-play.png` under
 `<raw>/<code>/iphone-6.9/` and run `python3 tools/export_screenshots.py <raw> --practice-only`.
+Run the same command without `--practice-only` for the other phone screens,
+the iPad score view and the share cards. Include `tracks.png` in each phone
+folder for the import guide. The 2.6 iPhone originals are 2532 × 1170.
 
 ## Local preview
 
